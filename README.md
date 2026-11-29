@@ -1,5 +1,7 @@
 # TERRITORIAL.IO NEWS STATION CONSTITUTION 📰
 
+> **v2.0 proposal.** The version in the designated Discord policy location remains in effect pending approval and the announced effective date.
+
 > *Open. Transparent. Fair.*
 
 > **A framework built for creators: protecting journalistic freedom, eliminating staff bias and building a transparent news ecosystem.**
@@ -312,7 +314,7 @@ Verified Station is an earned recognition status for stations that demonstrate:
 
 - Consistent layout formatting and structural effort.
 - Good-faith responsiveness to documented News Manager feedback.
-- No Major+ policy strikes on record, excluding overturned strikes.
+- No active Major or Severe findings against the station under Section IX. An overturned or expired finding does not disqualify a station.
 
 Lawful disagreement with feedback or the exercise of appeal rights does not count as non-responsiveness.
 
@@ -334,7 +336,7 @@ Revocation requires:
 
 A revocation remains active while an appeal is pending unless reversed or modified by the Tribunal.
 
-Verified status may not be denied or revoked in retaliation for lawful criticism.
+Verified status may not be denied or revoked in retaliation for lawful criticism. After a finding expires, the station may request a fresh two-person decision based on the current criteria. If an appeal overturns the sole basis for revocation, restore status and correct any resulting loss of queue priority under Section IX.8. A separate current basis for withholding status requires its own written decision and applicable review.
 
 ### 5. Priority Queueing
 
@@ -473,13 +475,19 @@ The waiting list operates on a first-come-first-served basis, subject only to th
 - **Tier 1:** Verified applicants, ordered by their complete application time.
 - **Tier 2:** Standard applicants, ordered by their complete application time.
 
-News Managers may verify eligibility and completeness but may not reorder applicants through personal discretion.
+News Managers or authorized substitutes may verify eligibility and completeness. Apply the same published requirements to every applicant. Publish the application route and what is needed for a complete application, including an owner contact, station affiliation and a representative submission. Acknowledge receipt privately, explain any missing information and confirm queue entry when complete. Use the time the complete application was received, even if staff acknowledge it later. Use submission order to break a timestamp tie where available. Explain any rejection or disputed placement in writing. An applicant or station may appeal a contested slot or admissions decision under Section IX.7.
+
+If a decision displaced a party in the queue and is overturned, restore the original queue time and tier. If the slot has already been assigned, prioritize the wrongly displaced party at the next slot it would have qualified for under Section VIII.5. Keep the current occupant’s approved slot.
 
 ### 3. Inactivity
 
-A station that publishes no relevant news for fourteen consecutive days may have its slot reassigned to the next eligible applicant.
+A station that publishes no relevant news for fourteen consecutive days may have its slot reassigned to the next eligible applicant. Count from the latest qualifying publication or, if the station has never published, from slot activation. Exclude periods when a documented platform or channel access problem or a temporary station-wide sanction prevented publication.
 
-A station removed solely for inactivity may reapply immediately when it wishes to return. It enters the waiting list under the ordinary priority and first-come-first-served rules.
+Before reassignment, privately tell the owner the dates relied on and allow at least 48 hours to identify a counting error or resume substantive publishing. If the inactivity is confirmed and continues, issue written reasons and the Section IX.7 appeal route. Inactivity by itself is not a strike. A station removed solely for inactivity may reapply immediately through the ordinary waiting list.
+
+### 4. Ownership and Rebranding
+
+Notify News Managers of a material ownership or affiliation change. Recheck eligibility, disclosures and any pending Verified decision using the ordinary rules. A genuine change of name or ownership does not reset the same station’s slot, publication history or station findings. An individual finding stays with the individual. When a purported transfer or rebrand appears to evade a restriction, establish continuity from evidence such as who retains editorial control or who is using the publishing privileges. Provide reasons and an appeal route for any decision that changes the station’s access.
 
 ## 🏛️ XI. NEWS ADMINISTRATION & AMENDMENTS
 
@@ -489,7 +497,13 @@ News Managers are appointed through the server’s Admin structure.
 
 When News Managers are unavailable, unable to moderate or disqualified by a conflict of interest, Admin Assistants may perform news-moderation and enforcement duties in their place.
 
-Substitution does not remove any two-person approval or independent-review safeguard established by this Constitution.
+Substitution does not remove any two-person approval or independent-review safeguard established by this Constitution. Any required pair may consist of two eligible News Managers, a News Manager and an eligible AA where substitution is needed, or two eligible AAs where no eligible News Managers can act. Each person makes their own review. If no eligible pair is available, defer the decision, explain the delay to those affected and apply only measures authorized for one person, subject to Section IX.3.
+
+Give complaints about selective enforcement, retaliation, conflicts or failure to follow procedure to an eligible News Manager or AA who was not involved. They must route challenges to an enforcement decision through Section IX and correct clear notice or record errors within their authority. An unresolved staff conduct issue goes through existing server staff procedures. Raising a concern or filing an appeal does not justify adverse treatment.
+
+Use the News Press Room, where available, for general guidance, policy updates and shared questions. Keep correction notices, case evidence and appeals in private contacts accessible to those handling or affected by the case. Preserve original internal action records and link subsequent corrections to the record.
+
+Permanent publishing revocation requires two eligible reviewers. Confirm an independent appeal route is available first. If it is unavailable, use an otherwise justified time-limited measure within the applicable approval rules.
 
 ### 2. Amendments
 
@@ -497,16 +511,18 @@ Changes to this Constitution or the abbreviated News Guidelines require approval
 
 Every approved amendment must:
 
-- Be publicly documented.
-- Identify its effective date.
+- Be publicly documented with a clear summary.
+- Identify its effective date and provide reasonable notice of material changes.
 - Be incorporated into the authoritative Discord version.
-- Be reflected in secondary guidelines within a reasonable period.
+- Be reflected in the abbreviated Guidelines by the effective date and in other affected guidance within a reasonable period.
+
+Before these amendments take effect, publish the appeal intake routes, the designated private station contact process and the public enforcement-record location. Confirm access to applicable higher-level rules and the rules journalists need to follow.
 
 ### 3. No Retroactive Enforcement
 
-A new or materially stricter rule may not be enforced against conduct that occurred before the rule’s effective date.
+A new or materially stricter rule may not be enforced against conduct that occurred before the rule’s effective date. Leaving an old article in place does not by itself trigger a v2.0 penalty. Apply the rules in effect to a later repost or a material new addition. An authorized restorative repost under Section IX.8 keeps the original date for that purpose. Use the new rolling-window method only when assessing publications from the effective date onward. Earlier qualifying publications may supply the history for that calculation.
 
-Later amendments may clarify future interpretation but may not be used to manufacture a past violation.
+Pending cases use the substantive rules in force when the conduct occurred and any later standard more favorable to the affected party. Apply the current notice and review protections to pending and future decisions. Use the new expiration periods for earlier findings as well. Where the date or prior finding cannot be substantiated, it may not be used to escalate. Existing decisions remain subject to their appeal rights and expiration rules. Adoption alone does not retroactively create a strike or reopen a closed case.
 
 ### 4. Policy Hierarchy
 
