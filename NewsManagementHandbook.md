@@ -1,21 +1,36 @@
 # News Management Handbook
 
-This is non-binding guidance for applying the Constitution. The Constitution controls all decisions. Keep contact details, evidence, permission maps and case records in approved restricted storage.
+This handbook offers guidance. The Constitution governs decisions. Keep contact details, evidence, notes about who can change permissions and case records in approved storage with restricted access.
 
-## Start with the smallest useful record
+## Giving someone a Fix-It Window
 
-- For an ordinary Fix-It request, keep the notice, delivery time, deadline and outcome. Use one case record if formal action follows.
-- A sample correction notice is “This concerns [article or conduct] and [rule]. The issue is [short reason]. Please [fix or withdraw] by [date, time and time zone]. Submit it through [private route].” For a formal action add its scope, duration, applicable evidence and the private appeal route and deadline.
-- On disputed or sensitive cases, record the specific grounds, approvals, original decision-makers and any safety risk. Save only the evidence needed and permitted. Before deletion, check whether there is a safe copy that includes the relevant media and context.
+- For a routine fix, save the notice, when it reached the recipient, the deadline and what happened. If the case leads to formal action, keep everything together in one case record.
+- Check where the notice went and whether the recipient can send in a fix. The station and the journalist may have different deadlines. If the route breaks, check Section IX.1 before counting any time against them.
 
-## Track cases and permissions together
+A private message might read:
 
-- Use one shared deadline list with a responsible staff member and backup for each live measure. Log the notice, start, next review or end time, and the channel privileges affected. Keep separate entries for separate restrictions within the case.
-- On appeal, record receipt, assignment, scope and decision deadline. Check that the reviewer accepted and has no conflict. Add reminders before the applicable deadlines, including response checks and the 48- and 72-hour steps during loss of review capacity. Escalate a missed response to the designated backup.
-- When a measure ends, check the current valid restrictions before changing roles or overrides. Confirm access with the member or an equivalent test role, record the change and notify them privately. For a contested slot, bring the impending allocation to the independent reviewer while interim relief can still preserve it.
+> Hi, this is about [article or conduct] and [rule]. The issue is [short reason]. The proposed severity is [severity]. [Explain why if Major.] Please [fix or withdraw] by [date, time and time zone] and send it through [private route].
 
-## Close the loop
+For formal action, also say what it affects and for how long. Explain the evidence they need to answer, with sensitive details removed as the Constitution requires. Include the private appeal route and deadline.
 
-- Check permission to post in the correct channel and that the cleared copy safely preserves the original meaning. A byline such as “Republished on behalf of [station]. Written by [author]. First published [date]” can make the new Discord timestamp understandable. Record the new link against the original entry.
-- Complete the record, Verified and queue corrections even when the article cannot return. Correct the original public summary using minimal safe detail. Track only the publication history needed to explain a disputed clan count or inactivity calculation.
-- Before the effective date, rehearse a silent reviewer, a blocked private contact, an overlapping restriction, and a deleted article or wrongfully allotted slot. Use examples or test accounts with no real case evidence. Verify that the backup can actually carry out each time-sensitive step.
+## Before deleting an article or restricting access
+
+- If the case is sensitive or disputed, write down why you acted, what evidence supports the action, who made and approved the decision, and what safety risk you found.
+- Before deleting, check whether you can safely and properly save the part of the article, media and context needed to review the case or repost it. Save only what you need and are allowed to keep.
+- Keep one shared deadline list. For each live measure, note who owns it and who can step in, when notice went out, when the measure started, when it must be reviewed or end, and which privileges it affects. If a member has two restrictions, give each its own entry in the case.
+- When a restriction ends, check for other valid restrictions before changing a role or channel permissions. Confirm the change with the member or an equivalent test role. Record what changed and tell the member privately.
+
+## Handling an appeal
+
+- Record when it arrived, who is assigned, what the appeal covers and when the decision is due. Check that the reviewer accepted and has no conflict of interest.
+- Set reminders for availability checks and the applicable deadlines. If a response is missed, alert the designated backup. Section IX.7 explains when the 48-hour reassignment clock starts, when the 72-hour stay applies and which deadlines keep running even when the reviewer changes.
+- If a disputed slot is about to be given away, flag it for the independent reviewer while a temporary decision could still save the slot.
+
+## Reposting and closing a case
+
+- Check that you can post in the right channel and that the cleared copy safely preserves the original meaning. When it's safe to give the details, a byline can say “Republished on behalf of [station]. Written by [author]. First published [date].” Attach the new link to the original entry.
+- Even if the article can't return, make the case, Verified status and waiting-list corrections that apply. Correct the public summary where it originally appeared, using only the details that are safe and needed. Keep just enough publication history to explain a disputed clan count or inactivity decision.
+
+## Before new rules take effect
+
+Rehearse an unresponsive reviewer, a blocked private notice route, overlapping restrictions, and a deleted article or a slot given away in error. Use made-up examples or test accounts with no real evidence. Have the backup try each step that has a deadline so you can see whether they have the permissions they need.
