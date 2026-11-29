@@ -35,7 +35,7 @@ Full rules in the [News Station Constitution on Discord](https://discord.com/cha
 
 ## 3. Format, satire and AI
 
-- Follow the Styling Guide. One thread per article, directly under it with the same title. Replies are optional.
+- Follow the Styling Guide. You may open one thread directly under each article, with the same title. Replies are optional.
 - Post satire in **Satire News**. Make the community parody clear in text or media. Translate important text or speech into English if needed. Filler, bare links and screenshots without context don't qualify.
 - AI help is allowed. Check facts, quotes, sources and media. No raw, substantially unedited AI drafts. Staff need reliable evidence of AI use. Detectors, style and suspicion fall short, even together.
 - Routine spelling, grammar, translation and formatting help needs no label. Use this label alongside materially AI-generated satire text or synthetic media.
@@ -52,7 +52,7 @@ Full rules in the [News Station Constitution on Discord](https://discord.com/cha
 
 ### Fixing an article
 
-Keep a working private station contact. The window starts with valid notice and a working way to send a fix. You get **24 hours for Minor** and **one hour for Major**. Fix or withdraw on time to avoid a strike for the defect. Proven misconduct that already happened can still be penalized. If staff skipped a required window and a fixable problem remains, you get the full window.
+Keep a working private station contact. The window starts with valid notice and a working way to send a fix. You get **24 hours for Minor** and **one hour for Major**. Fix or withdraw on time to avoid a strike for the defect. Staff can still act on proven misconduct that already happened. If staff skipped a required window and a fixable problem remains, you get the full window.
 
 Severe risks can need immediate action. A temporary emergency publishing restriction in a Severe case ends at 24 hours without two approvals. Removal solely for structure or styling needs two eligible decision-makers.
 
@@ -67,7 +67,7 @@ Severe risks can need immediate action. A temporary emergency publishing restric
 
 Appeal formal warnings, strikes, removals, material publishing or thread limits, and Verified, application, queue or slot decisions. Use the private route in your written notice within **seven days of valid notice**.
 
-An independent reviewer has **14 days from receipt**, with one explained extension of up to seven days. Filing alone doesn't pause enforcement. If staff miss the final deadline for a decision on the case, they must lift the disputed news restriction and set the finding aside for strike progression, Verified status and the queue while review continues. A permanent publishing revocation can pause sooner if independent review becomes unavailable.
+An independent reviewer has **14 days from receipt**, with one explained extension of up to seven days. Filing alone doesn't pause enforcement. If the final deadline passes without an independent decision on the case, staff must lift the disputed news restriction and set the finding aside for strike progression, Verified status and the queue while review continues. A permanent publishing revocation can pause sooner if independent review becomes unavailable.
 
 ### Republishing a cleared article
 
