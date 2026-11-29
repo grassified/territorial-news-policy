@@ -9,7 +9,7 @@
 ### 1. Authority and Scope
 
 - This Constitution governs News Stations, Station Owners, Journalists, News Managers and news-related enforcement within the Territorial.io Community Server.
-- The [Territorial.io Terms](https://territorial.io/terms) and the General Server Rules remain applicable.
+- The [Territorial.io Terms](https://territorial.io/terms) and the applicable General Server Rules remain in force, including the Discord Terms those rules incorporate. See Section XI.4.
 - If the News Styling Guide, abbreviated News Guidelines, a manager instruction or any other secondary news policy conflicts with this Constitution, this Constitution prevails.
 - The version published in the designated Discord policy location is authoritative.
 - Any GitHub repository or other external copy is an unofficial transparency and version-history mirror and does not independently create policy.
@@ -44,9 +44,9 @@ All News Stations shall report news in a factual and evidence-based manner. Ever
 
 A journalist must distinguish verified facts from allegations, interpretation and opinion. A factual error made despite reasonable verification efforts is not automatically misinformation.
 
-Support Major Factual Claims with sources that readers can understand and assess. Explain what a source establishes and disclose significant gaps. For claims about activity, popularity or other statistics, give the metric, source, time period and relevant limitations. Apply comparable measures to both sides or explain the difference and limit the conclusion. For example, comparing one server’s weekly contributors with another’s total members cannot establish which server is more active.
+Support Major Factual Claims with assessable sources and explain significant gaps. For statistics, give the metric, source, period and relevant limitations. Compare like with like or qualify the conclusion. Comparing one server’s weekly contributors with another’s total members, for example, cannot show which is more active.
 
-A headline and accompanying images must accurately reflect the report and its level of certainty. Quote people accurately and keep the context needed to understand their meaning. Crop or redact evidence where appropriate, while preserving its meaning. Use attribution or a description of verification where a source needs protection under Section I.3.
+Headlines and images must reflect the report’s evidence and certainty. Quote accurately and preserve meaning when cropping or redacting. Where a source needs protection, explain how you verified the claim without identifying the source (Section I.3).
 
 ### 2. Article Categories and Disclosures
 
@@ -76,11 +76,13 @@ Legitimate public-interest reporting may include leaked information concerning c
 
 Malicious Leaks are prohibited. Do not publish passwords, private identifying information, intimate material or information likely to enable harassment or unauthorized access.
 
-The fact that information originated from a DM, private staff channel or archive does not by itself make its publication a Malicious Leak. A report on a moderation decision may use relevant excerpts of official feedback, including feedback sent by DM, when it helps readers understand a matter of community interest. Explain the reporting purpose, use only what is needed, keep relevant context and redact unrelated identifiers and sensitive details. Examples of public interest include explaining a policy’s application or documenting abuse of authority.
+The fact that information originated from a DM, private staff channel or archive does not by itself make its publication a Malicious Leak. Use relevant excerpts of official moderation feedback, including DMs, when they serve a public interest such as explaining how a policy was applied or documenting abuse of authority. Explain the purpose, publish only what is needed, preserve context and redact unrelated identifiers and sensitive details.
 
-Personal conversation carries a stronger expectation of privacy. Seek consent where practicable and safe as an editorial practice. Publishing private personal material without consent requires a concrete public-interest reason and the same limits on necessity, context and redaction. Treat sensitive staff material with the same care, including information that could enable abuse or expose confidential sources. Report the substance without reproducing sensitive details when that can tell the story adequately.
+Personal conversations carry a stronger expectation of privacy. Seek consent when safe and practicable. Publishing personal messages without consent requires a concrete public-interest reason and the same limits on necessity, context and redaction. Apply those limits to sensitive staff material and describe it without reproducing sensitive details where possible.
 
-Such material remains subject to any applicable General Server Rule concerning privacy, confidentiality or unauthorized disclosure. If enforcement relies on a separate privacy or confidentiality rule rather than the Malicious Leak provisions of this Constitution, the enforcement notice must identify that specific rule.
+A report about how a publishing rule was applied may quote the relevant passage of official moderation feedback with unrelated names and private details removed. A private exchange about someone’s family or medical situation has no place in coverage of a publishing dispute unless specific details are essential to a concrete public-interest claim and can be published safely under the applicable rules. Taking part in a private conversation does not by itself justify publishing it.
+
+Where an applicable higher-level rule governs privacy or disclosure, follow it. Identify the specific rule in any enforcement notice that relies on it. Reports based on a confidential source may describe their verification without revealing the source.
 
 ### 4. Right of Response & Transparency
 
@@ -156,11 +158,13 @@ All articles in Territorial News must have a clear connection to Territorial.io,
 
 ### 5. Community Elections
 
-Election reporting, candidate interviews, evidence-based criticism and clearly labeled editorials are permitted. In an editorial, an author may endorse a candidate and give reasons. Distinguish endorsements from direct campaigning. News posts may not serve primarily as campaign ads, recruitment drives, campaign sign-up pushes or coordinated promotional drops. A reasoned editorial recommendation may say how the author thinks readers should vote. Apply the ordinary evidence, disclosure, right-of-response and conduct rules to all candidates. Criticism or humor alone does not prove harassment.
+Election reporting, interviews, evidence-based criticism and reasoned endorsements in labeled editorials are permitted. Apply the same evidence, disclosure, right-of-response and conduct rules to all candidates.
+
+An independent editorial may explain why an author endorses a candidate, compare two platforms and disclose the author’s campaign role if relevant. A campaign-supplied banner placed as a news post, copies of a coordinated campaign pitch, or a post chiefly directing readers to join a campaign are promotion or recruitment. Labeling or disclosing a placement does not make it reportorial. Quotations or relevant source references in reporting may be used for context subject to Section II.3 and applicable higher-level rules.
 
 ### 6. Community Tools and Automation
 
-Relevant reporting about a tool is permitted, including discussion of its purpose, documented uses and risks. Relevant links to safe, open-source community utilities, such as compliant statistics trackers or map tools, remain allowed under Section II.3. Do not distribute or promote a prohibited use, or include access links or instructions that materially enable it. Identify the specific applicable rule and the feature, use or destination that makes it applicable. If a project has both permitted and prohibited uses, assess what the article actually facilitates. Possible misuse by itself does not establish a violation. Apply the conflict disclosure in Section II.3 to authors reporting on their own projects. Assess later updates on the evidence available at that time.
+Report on relevant tools, uses and risks. Relevant links to safe, open-source utilities such as compliant statistics trackers or map tools remain allowed under Section II.3, including its disclosure rules. Do not distribute or promote a prohibited use or provide links or instructions that materially enable it. For example, a report can explain the significance of a game’s cheating problem without distributing a cheating tool. The General Server Rules on cheating and tool distribution continue to apply. Assess what the article actually enables, including any later updates. To enforce, identify the governing rule and the specific feature, use or destination. Possible misuse alone is insufficient.
 
 ## 💬 III. THREAD & READER ENGAGEMENT RULES
 
@@ -204,8 +208,9 @@ A Clan-Affiliated Station must not allow coverage of its affiliated clan to domi
 
 - Once a station has published at least ten articles, no more than **four of its ten most recently published articles** may be Clan-Focused Articles.
 - Before a station reaches ten articles, no more than half of its published articles, rounded up and subject to a maximum of four, may be Clan-Focused.
-- Count substantive publications across Territorial News and Satire News by their original publication order, including the article being assessed. A substantive satire post counts as a publication. If a station has 5 qualifying publications, up to 3 may be Clan-Focused. At 9, the maximum is 4. At 10 and above, use the latest 10 and the cap of 4.
-- Assess substance rather than titles or labels. Count substantially duplicate or artificially split coverage once, in the earliest position. Disregard token filler used to manipulate the calculation. A correction, takedown, withdrawal or repost does not move or erase an otherwise qualifying article from its original position. Record the publications and classifications used in a disputed count.
+- Count substantive publications across Territorial News and Satire News, including substantive visual or written satire, in original publication order. Include the article being assessed. At 5 qualifying publications, up to 3 may be Clan-Focused. At 9, the maximum is 4. At 10 and above, use the latest 10 and the cap of 4.
+- Assess substance. Count duplicates or artificially split coverage once in the earliest position, and disregard token filler. Deletion, withdrawal, a correction or authorized republication under Section IX.9 does not erase, move or add a qualifying entry. Keep the original position even if the message link changes or a safe copy is unavailable. Keep the original classification when a remedial repost tells the same story. Preserve enough non-sensitive evidence to support the count and record the entries used in a dispute.
+- Changing an existing article’s main subject requires checking its new classification in its original position before publishing the change. For example, if four of the last ten are already Clan-Focused, turning a general article in those ten into clan coverage would exceed the cap. A genuinely new story presented as a new publication is assessed as a new entry. A repost under Section IX.9 may carry approved fixes and keeps the original story.
 
 The window does not reset on a calendar boundary or rebrand. A station over the limit may publish compliant non-clan coverage to return to balance. New Clan-Focused Articles must fit within the applicable limit.
 
@@ -265,7 +270,7 @@ A Satire News post must have an identifiable satirical premise relevant to Terri
 
 - A captioned edited image that recasts a routine game event as a fictional emergency can qualify. So can a short comic or edited clip with a clear setup and payoff.
 - A reposted meme can qualify when original framing changes its meaning and makes a recognizable community point. A familiar meme with an unrelated caption, two filler sentences, emojis alone, a contextless screenshot or a bare video link does not qualify.
-- Apply the rule to the premise, relevance and presentation. A joke can qualify even when a reviewer finds it unfunny. A plausible rule issue must be stated in the notice. Use the Minor Fix-It Window for a correctable presentation defect and follow Section V.2 for removal solely on structural grounds.
+- Apply the rule to the premise, relevance and presentation. A joke can qualify even when a reviewer finds it unfunny. Identify the specific rule and defect in the notice. Use the Minor Fix-It Window for a correctable presentation defect and follow Section V.2 for removal solely on structural grounds.
 
 ### 3. Language & Conduct
 
@@ -283,7 +288,7 @@ Grammar correction, spellchecking, translation, formatting assistance and simila
 
 ### 2. Prohibited Raw or Deceptive Content
 
-Publishing raw, substantially unedited AI drafts as low-effort content is prohibited. Substantive editing means taking responsibility for the content by checking claims, supplying relevant context and making the piece coherent and useful. Cosmetic changes alone do not address those defects. Apply the same accuracy, substance and presentation standards to human-written and AI-assisted work.
+Publishing raw, substantially unedited AI drafts as low-effort content is prohibited. Substantive editing checks claims, adds needed context and makes the piece coherent. Apply the same accuracy, substance and presentation standards to human-written and AI-assisted work.
 
 Deceptive AI use, fabricated quotations, fake evidence presented as real and materially false claims resulting from inadequate verification may be enforced according to their actual severity.
 
