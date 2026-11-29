@@ -9,7 +9,7 @@
 ### 1. Authority and Scope
 
 - This Constitution governs News Stations, Station Owners, Journalists, News Managers and news-related enforcement within the Territorial.io Community Server.
-- Territorial.io Terms and the General Server Rules remain applicable.
+- The [Territorial.io Terms](https://territorial.io/terms) and the applicable General Server Rules remain in force, including the Discord Terms those rules incorporate. See Section XI.4.
 - If the News Styling Guide, abbreviated News Guidelines, a manager instruction or any other secondary news policy conflicts with this Constitution, this Constitution prevails.
 - The version published in the designated Discord policy location is authoritative.
 - Any GitHub repository or other external copy is an unofficial transparency and version-history mirror and does not independently create policy.
@@ -46,6 +46,10 @@ All News Stations shall report news in a factual and evidence-based manner. Ever
 
 A journalist must distinguish verified facts from allegations, interpretation and opinion. A factual error made despite reasonable verification efforts is not automatically misinformation.
 
+Support Major Factual Claims with assessable sources and explain significant gaps. For statistics, give the metric, source, period and relevant limitations. Compare like with like or qualify the conclusion. Comparing one server’s weekly contributors with another’s total members, for example, cannot show which is more active.
+
+Headlines and images must reflect the report’s evidence and certainty. Quote accurately and preserve meaning when cropping or redacting. Where a source needs protection, explain how you verified the claim without identifying the source (Section I.3).
+
 ### 2. Article Categories and Disclosures
 
 Articles must be presented according to their actual nature:
@@ -72,11 +76,15 @@ The use of a confidential or anonymous source does not by itself make a report p
 
 Legitimate public-interest reporting may include leaked information concerning community governance, public conduct, clan politics or other matters affecting the Territorial.io community.
 
-Malicious Leaks are prohibited. Public-interest value does not justify publishing passwords, private identifying information, intimate material or information likely to enable harassment or unauthorized access.
+Malicious Leaks are prohibited. Do not publish passwords, private identifying information, intimate material or information likely to enable harassment or unauthorized access.
 
-The fact that information originated from a private, staff-only or archived channel does not by itself make its publication a Malicious Leak.
+The fact that information originated from a DM, private staff channel or archive does not by itself make its publication a Malicious Leak. Use relevant excerpts of official moderation feedback, including DMs, when they serve a public interest such as explaining how a policy was applied or documenting abuse of authority. Explain the purpose, publish only what is needed, preserve context and redact unrelated identifiers and sensitive details.
 
-Such material remains subject to any applicable General Server Rule concerning privacy, confidentiality or unauthorized disclosure. If enforcement relies on a separate privacy or confidentiality rule rather than the Malicious Leak provisions of this Constitution, the enforcement notice must identify that specific rule.
+Personal conversations carry a stronger expectation of privacy. Seek consent when safe and practicable. Publishing personal messages without consent requires a concrete public-interest reason and the same limits on necessity, context and redaction. Apply those limits to sensitive staff material and describe it without reproducing sensitive details where possible.
+
+A report about how a publishing rule was applied may quote the relevant passage of official moderation feedback with unrelated names and private details removed. A private exchange about someone’s family or medical situation has no place in coverage of a publishing dispute unless specific details are essential to a concrete public-interest claim and can be published safely under the applicable rules. Taking part in a private conversation does not by itself justify publishing it.
+
+Where an applicable higher-level rule governs privacy or disclosure, follow it. Identify the specific rule in any enforcement notice that relies on it. Reports based on a confidential source may describe their verification without revealing the source.
 
 ### 4. Right of Response & Transparency
 
@@ -95,7 +103,7 @@ The Right of Response does not give a subject the power to indefinitely delay pu
 - Minor spelling, grammar or formatting errors may be corrected without a formal notice.
 - A material factual error must be corrected promptly and accompanied by a visible correction or update note.
 - An article whose central claim is fundamentally unsupported or false must be retracted or replaced with a clear retraction notice.
-- A prompt, good-faith correction may mitigate enforcement.
+- A prompt, good-faith correction may mitigate enforcement. Section IX governs when a timely fix prevents a strike.
 - A correction does not automatically erase responsibility for reckless misinformation or deliberate fabrication.
 
 ### 6. Journalistic Immunity
@@ -141,17 +149,24 @@ Criticism, disagreement, embarrassment and negative coverage do not by themselve
 
 ### 3. Promotions & Allowed Links
 
-- Direct advertising of external Discord servers, giveaways, recruitment campaigns, bots or products is prohibited.
-- Neutral articles informing the community about community-hosted events are permitted.
-- Safe, open-source community tools and utilities, such as compliant statistics trackers or map tools, may be linked where relevant.
-- Independent, non-clan stations may include one small masked footer link pointing directly to their publication archive or Discord server.
-- Clan-Affiliated Stations may not include archive links, publication-server links or Discord invite links. They may not use an intermediary page to evade this restriction.
+- Direct advertising or recruitment for external servers, clans, giveaways, bots, products or services is prohibited. This covers disguised calls to join, buy, sign up or install for promotional purposes, including codes, screenshots, redirects and external pages that serve that purpose. Apply the rule to the article and the destination together. A relevant source link or neutral community-event report is permissible under the other link rules below.
+- Disclose relevant ownership, development roles, sponsorship or other material ties in the article. Disclosure leaves the advertising rule in effect. Assess what the article does, including its wording, framing, links and calls to action. An author’s tie to the subject is evidence of a potential conflict, not proof of advertising.
+- Independent, non-clan stations may include one small masked footer link pointing directly to their publication archive or Discord server. The allowance is for publication access and does not cover a destination used mainly to recruit or advertise.
+- Clan-Affiliated Stations may not include archive links, publication-server links or Discord invite links, including embedded invites and intermediary pages that lead readers to these destinations. A legitimate external source is permissible only if it also complies with these rules. A clan station’s archive remains out of bounds even when its individual articles are legitimate.
 
 ### 4. Relevancy
 
-All articles published in Territorial News must be directly relevant to Territorial.io, clan politics, community events, in-game updates or open-source community utilities.
+All articles in Territorial News must have a clear connection to Territorial.io, its players, clans, community events, game updates or community tools. Explain an indirect connection when it is material to the story. Useful coverage of a small project or group can qualify. Brief comparisons or references to other games are permitted when the main subject stays relevant.
 
-Small references or comparisons to other games are permitted when the main subject remains relevant to Territorial.io.
+### 5. Community Elections
+
+Election reporting, interviews, evidence-based criticism and reasoned endorsements in labeled editorials are permitted. Apply the same evidence, disclosure, right-of-response and conduct rules to all candidates.
+
+An independent editorial may explain why an author endorses a candidate, compare two platforms and disclose the author’s campaign role if relevant. A campaign-supplied banner placed as a news post, copies of a coordinated campaign pitch, or a post chiefly directing readers to join a campaign are promotion or recruitment. Labeling or disclosing a placement does not make it reportorial. Quotations or relevant source references in reporting may be used for context subject to Section II.3 and applicable higher-level rules.
+
+### 6. Community Tools and Automation
+
+Report on relevant tools, uses and risks. Relevant links to safe, open-source utilities such as compliant statistics trackers or map tools remain allowed under Section II.3, including its disclosure rules. Do not distribute or promote a prohibited use or provide links or instructions that materially enable it. For example, a report can explain the significance of a game’s cheating problem without distributing a cheating tool. The General Server Rules on cheating and tool distribution continue to apply. Assess what the article actually enables, including any later updates. To enforce, identify the governing rule and the specific feature, use or destination. Possible misuse alone is insufficient.
 
 ## 💬 III. THREAD & READER ENGAGEMENT RULES
 
@@ -185,7 +200,7 @@ Repeated thread spam may result in thread privileges being revoked.
 
 ### 1. Mandatory Disclosure
 
-Every Clan-Affiliated Station must include the following disclaimer on every published article:
+Every Clan-Affiliated Station must include the following disclaimer in each published article. A station profile or an image that merely shows a clan logo does not substitute for the disclaimer. Identify each applicable affiliation.
 
 `⚠️ This news station is affiliated with [Clan Name].`
 
@@ -195,12 +210,11 @@ A Clan-Affiliated Station must not allow coverage of its affiliated clan to domi
 
 - Once a station has published at least ten articles, no more than **four of its ten most recently published articles** may be Clan-Focused Articles.
 - Before a station reaches ten articles, no more than half of its published articles, rounded up and subject to a maximum of four, may be Clan-Focused.
-- Managers shall evaluate the substance of an article rather than its title or selected category.
-- Artificially divided articles, token filler articles or substantially duplicate reports published to manipulate the rolling window may be disregarded or counted together.
+- Count substantive publications across Territorial News and Satire News, including substantive visual or written satire, in original publication order. Include the article being assessed. At 5 qualifying publications, up to 3 may be Clan-Focused. At 9, the maximum is 4. At 10 and above, use the latest 10 and the cap of 4.
+- Assess substance. Count duplicates or artificially split coverage once in the earliest position, and disregard token filler. Deletion, withdrawal, a correction or authorized republication under Section IX.9 does not erase, move or add a qualifying entry. Keep the original position even if the message link changes or a safe copy is unavailable. Keep the original classification when a remedial repost tells the same story. Preserve enough non-sensitive evidence to support the count and record the entries used in a dispute.
+- Changing an existing article’s main subject requires checking its new classification in its original position before publishing the change. For example, if four of the last ten are already Clan-Focused, turning a general article in those ten into clan coverage would exceed the cap. A genuinely new story presented as a new publication is assessed as a new entry. A repost under Section IX.9 may carry approved fixes and keeps the original story.
 
-The calculation includes the article being assessed. It does not reset at the start of a new week or month.
-
-This rule establishes a rolling limit rather than requiring a fixed number of unrelated articles before every Clan-Focused report. Stations must not publish filler merely to satisfy the calculation.
+The window does not reset on a calendar boundary or rebrand. A station over the limit may publish compliant non-clan coverage to return to balance. New Clan-Focused Articles must fit within the applicable limit.
 
 Recruitment and advertising remain prohibited regardless of the rolling-window calculation.
 
@@ -212,7 +226,7 @@ Clan-Affiliated Stations are subject to the same factual, structural and conduct
 
 ### 1. Styling Guide Compliance
 
-Articles must comply with the official News Styling Guide, including reasonable paragraph spacing, clear headers, sound English grammar and context links or screenshots supporting Major Factual Claims.
+Articles must comply with the official News Styling Guide, including reasonable paragraph spacing, clear headers, sound English grammar and evidence for Major Factual Claims under Section I, such as context links or screenshots.
 
 The Styling Guide may clarify presentation requirements but may not create substantive offenses or override rights established by this Constitution.
 
@@ -242,17 +256,17 @@ Follow the private notice, logging and public-record requirements in Section IX.
 
 Satire and humor articles are permitted exclusively in Satire News.
 
-### 2. Minimum Article Structure
+### 2. Minimum Content
 
-Satire posts must include a clear headline and a structured body containing at least two distinct sentences.
+A Satire News post must have an identifiable satirical premise relevant to Territorial.io or its community and enough original writing, editing or contextual presentation to communicate it. The premise must be understandable from the post and any accompanying media. Use a headline for written parody articles. A caption, title card, dialogue or the visual sequence itself may carry the premise in an image, comic, graphic or edited video. Make the fictional or parodic treatment clear enough that readers are unlikely to mistake it for factual reporting.
 
-Single-line shitposts, raw link drops and unformatted screenshots without a parodic narrative are prohibited as low-effort spam.
+- A captioned edited image that recasts a routine game event as a fictional emergency can qualify. So can a short comic or edited clip with a clear setup and payoff.
+- A reposted meme can qualify when original framing changes its meaning and makes a recognizable community point. A familiar meme with an unrelated caption, two filler sentences, emojis alone, a contextless screenshot or a bare video link does not qualify.
+- Apply the rule to the premise, relevance and presentation. A joke can qualify even when a reviewer finds it unfunny. Identify the specific rule and defect in the notice. Use the Minor Fix-It Window for a correctable presentation defect and follow Section V.2 for removal solely on structural grounds.
 
 ### 3. Language & Conduct
 
-Satire must be written in English or include an English translation.
-
-Profanity in another language, toxic insults, slurs, targeted harassment or other rule violations do not become permissible merely because content is labeled as satire.
+Use English or provide an English translation for material text and speech. A visual post that communicates its premise without words needs no added prose. Harassment, slurs, threats and foreign-language profanity disguised as satire remain subject to the conduct rules.
 
 All satire remains subject to Territorial.io Terms and the General Server Rules.
 
@@ -266,7 +280,7 @@ Grammar correction, spellchecking, translation, formatting assistance and simila
 
 ### 2. Prohibited Raw or Deceptive Content
 
-Publishing raw, substantially unedited AI-generated drafts as low-effort content is prohibited.
+Publishing raw, substantially unedited AI drafts as low-effort content is prohibited. Substantive editing checks claims, adds needed context and makes the piece coherent. Apply the same accuracy, substance and presentation standards to human-written and AI-assisted work.
 
 Deceptive AI use, fabricated quotations, fake evidence presented as real and materially false claims resulting from inadequate verification may be enforced according to their actual severity.
 
@@ -276,19 +290,17 @@ Properly disclosed Unverified Reports remain subject to Section I; AI assistance
 
 Authors remain fully responsible for every factual claim, quotation, image and source included in their articles, regardless of whether AI assisted with research or drafting.
 
-Materially false claims caused by negligent or reckless verification, including AI hallucinations, are assessed under the same standards as other factual errors or misinformation.
+Assess factual errors, reckless misinformation and fabrication involving AI under the same standards as other content, including the correction process in Sections I and IX.
 
 Blaming an AI system does not excuse a violation.
 
 ### 4. Evidence of AI Use
 
-An AI-detection tool or score, by itself, is not sufficient evidence that an article violates this section.
-
-News Managers must consider the content, editing quality, verification failures, deceptive presentation and other reasonably available evidence.
+AI detectors, unusual writing style and personal suspicion, alone or together, are insufficient grounds for punishment. Document objective defects such as unsupported claims, an invented quote or materially misleading media. Where the alleged violation specifically requires proof of AI use, identify separate reliable evidence, such as a credible admission or verifiable provenance.
 
 ### 5. AI Satire and Media Disclosure
 
-Articles using AI-generated satire text, synthetic media or fake AI screenshots must include:
+Posts using materially AI-generated satire text, synthetic media or fake AI screenshots must include this visible disclosure alongside the content. The label does not authorize fake evidence presented as real. Routine assistance listed in Section VII.1 does not require the label.
 
 `🤖 AI-generated content/satire`
 
