@@ -2,525 +2,306 @@
 
 > *Open. Transparent. Fair.*
 
-> **A framework built for creators: protecting journalistic freedom, eliminating staff bias and building a transparent news ecosystem.**
+> **v2.0 is pending formal Admin Assistant approval and an announced effective date. The current Discord policy remains in force until then.**
 
 ## PRELIMINARY PROVISIONS
 
 ### 1. Authority and Scope
 
-- This Constitution governs News Stations, Station Owners, Journalists, News Managers and news-related enforcement within the Territorial.io Community Server.
-- Territorial.io Terms and the General Server Rules remain applicable.
-- If the News Styling Guide, abbreviated News Guidelines, a manager instruction or any other secondary news policy conflicts with this Constitution, this Constitution prevails.
-- The version published in the designated Discord policy location is authoritative.
-- Any GitHub repository or other external copy is an unofficial transparency and version-history mirror and does not independently create policy.
+This Constitution governs Territorial.io news. The designated Discord version is authoritative. GitHub is a transparency and version-history mirror. Section XI.4 sets the authority of this Constitution and higher-level rules, including the [Territorial.io Terms](https://territorial.io/terms).
 
 ### 2. Definitions
 
-For the purposes of this Constitution:
-
-- **News Station:** An approved publication authorized to publish through the Territorial.io news system.
-- **Journalist:** A person authorized to publish for an approved News Station.
-- **Station Owner:** The person responsible for the operation and conduct of a News Station.
-- **News Manager:** A person appointed through the server’s Admin structure to administer the news system and enforce this Constitution.
-- **Admin Assistant (AA):** A server official who may substitute for a News Manager when News Managers are unavailable, unable to act or disqualified by a conflict of interest.
-- **Clan-Affiliated Station:** A station owned, operated, controlled, sponsored or materially affiliated with a Territorial.io clan or organized group.
-- **Clan-Focused Article:** An article primarily concerning the station’s affiliated clan, its leadership, internal affairs, achievements, disputes, alliances or interests. Incidental references do not make an article Clan-Focused.
-- **News:** Reporting primarily intended to communicate verified facts.
-- **Analysis:** Evidence-based interpretation or explanation that goes beyond a direct factual report.
-- **Editorial:** An article primarily expressing the opinion of an author or station.
-- **Unverified Report:** Reporting based materially on rumors, speculation or allegations that have not been sufficiently verified.
-- **Satire:** Clearly separated fictional, parodic or humorous content not presented as factual reporting.
-- **Major Factual Claim:** A factual assertion important to the article’s main conclusion, allegations or public impact.
-- **Strike:** A formally logged disciplinary finding under the progressive enforcement system.
-- **Restriction:** A temporary or permanent limitation on publishing privileges.
-- **Malicious Leak:** The publication of private personal information, credentials, intimate material or other sensitive information primarily intended or reasonably likely to facilitate harassment, doxxing, unauthorized access or serious personal harm.
-- **Recruitment or Advertising:** Content whose primary purpose is to attract members, participants, customers or traffic to a clan, server, product, giveaway, bot or service.
+- A **News Station** is an approved publication. Its **Station Owner** runs it and **Journalists** are authorized to publish for it.
+- **News Managers** administer news. **Admin Assistants (AAs)** substitute and designate appeal reviewers under Sections IX.7 and XI.1.
+- A **Clan-Affiliated Station** is owned, operated, controlled, sponsored or materially affiliated with a Territorial.io clan or organized group. A **Clan-Focused Article** primarily concerns such an affiliation, its leadership, activities or interests. Incidental references do not count.
+- A **Major Factual Claim** is important to the article's conclusion, allegations or public impact. A **Malicious Leak** discloses sensitive material with the purpose or likely effect of facilitating harassment, doxxing, unauthorized access or serious personal harm.
+- A **strike** is a formal disciplinary finding, including the first logged Minor warning. A Fix-It notice does not count. A **restriction** limits news-publishing privileges, and a **publishing revocation** removes them for a stated period or permanently. Verified status is separate.
 
 ## 💼 I. DUTIES & FREEDOM OF JOURNALISM
 
 ### 1. Factual Reporting
 
-All News Stations shall report news in a factual and evidence-based manner. Every journalist must make reasonable efforts to verify facts and evidence before publication.
-
-A journalist must distinguish verified facts from allegations, interpretation and opinion. A factual error made despite reasonable verification efforts is not automatically misinformation.
+Verify material facts with reasonable care. Distinguish facts, allegations, interpretation and opinion. Support Major Factual Claims with assessable evidence and explain significant gaps. State the measure, source and period for statistics and qualify comparisons of unlike figures. Preserve meaning and certainty in headlines, quotes, crops and redactions.
 
 ### 2. Article Categories and Disclosures
 
-Articles must be presented according to their actual nature:
-
-- **News** must be primarily factual.
-- **Analysis** must be grounded in disclosed facts or evidence and clearly presented as analysis.
-- **Editorials** must include the following disclaimer:
+**News** primarily reports verified facts. **Analysis** clearly identifies interpretation grounded in evidence. **Editorials** express opinion and require the following label.
 
 `EDITORIAL — This article contains the opinion of its author or news station.`
 
-**Unverified Reports** must include the following disclaimer directly below the title:
+An **Unverified Report** relies materially on unverified information or allegations. Place the following disclaimer directly below its title.
 
 `⚠️ UNVERIFIED REPORT: This article covers community rumors/speculation. No official evidence has been verified.`
 
-**Satire** must comply with Section VI.
-
-A label does not excuse fabrication, harassment or reckless disregard for accuracy.
+**Satire** is clearly parodic or fictional and follows Section VI. No label excuses fabrication, harassment or reckless disregard for accuracy.
 
 ### 3. Community Rumors, Leaks and Confidential Sources
 
-News Stations may cover community discussions, leaks, anonymous sources and unverified rumors when handled responsibly.
+Responsible reporting on rumors, leaks and confidential sources is allowed. Assess the source, corroborate material claims and describe verification without exposing confidential sources.
 
-The use of a confidential or anonymous source does not by itself make a report prohibited or unverified. Journalists must make reasonable efforts to assess the source and corroborate material claims, and must clearly distinguish confirmed facts from allegations.
+Use only the private material needed for public-interest reporting, including relevant official feedback. Preserve context and redact unrelated identifiers and sensitive details. Seek consent to quote personal conversations where safe and practicable. Without consent, publication requires a concrete public interest and the same limits on necessity, context and redaction.
 
-Legitimate public-interest reporting may include leaked information concerning community governance, public conduct, clan politics or other matters affecting the Territorial.io community.
+Malicious Leaks are prohibited. Do not publish credentials, private identifying information, intimate material or material likely to enable harassment or unauthorized access. Private origin alone does not establish a violation. Follow applicable higher-level privacy rules and name the specific rule if enforcing it.
 
-Malicious Leaks are prohibited. Public-interest value does not justify publishing passwords, private identifying information, intimate material or information likely to enable harassment or unauthorized access.
+### 4. Right of Response and Transparency
 
-The fact that information originated from a private, staff-only or archived channel does not by itself make its publication a Malicious Leak.
-
-Such material remains subject to any applicable General Server Rule concerning privacy, confidentiality or unauthorized disclosure. If enforcement relies on a separate privacy or confidentiality rule rather than the Malicious Leak provisions of this Constitution, the enforcement notice must identify that specific rule.
-
-### 4. Right of Response & Transparency
-
-When covering controversial community disputes, serious allegations or major clan developments, journalists are not required to obtain approval before reporting. However, where circumstances reasonably permit, they must offer materially affected parties a reasonable opportunity to comment.
-
-If a contacted party declines or does not respond before publication, the article must state:
+For serious allegations, controversial disputes or major clan developments, give materially affected parties a reasonable opportunity to comment where practicable. Their permission is unnecessary. If a contacted party declines or does not reply, include the following note.
 
 `Reached out to [Party] for comment; no response was provided prior to publication.`
 
-Breaking or time-sensitive reporting may be published before a response is received. If a substantive response is later received, the station must add it, fairly summarize it or acknowledge it through an update when reasonably practicable.
+Time-sensitive reporting may proceed before a response arrives. Add, fairly summarize or acknowledge a substantive later response where reasonably practicable.
 
-The Right of Response does not give a subject the power to indefinitely delay publication.
+### 5. Corrections and Retractions
 
-### 5. Corrections & Retractions
-
-- Minor spelling, grammar or formatting errors may be corrected without a formal notice.
-- A material factual error must be corrected promptly and accompanied by a visible correction or update note.
-- An article whose central claim is fundamentally unsupported or false must be retracted or replaced with a clear retraction notice.
-- A prompt, good-faith correction may mitigate enforcement.
-- A correction does not automatically erase responsibility for reckless misinformation or deliberate fabrication.
+Fix material factual errors promptly with a visible correction. Retract or replace a report whose central claim is false or fundamentally unsupported, with a clear notice. Minor typos or formatting errors may be corrected silently. Section IX.1 governs the effect of correction on enforcement.
 
 ### 6. Journalistic Immunity
 
-This Constitution guarantees immunity from arbitrary punishment for legitimate journalistic activity.
-
-Lawful criticism, embarrassment, disagreement, negative coverage or publication of uncomfortable facts does not by itself constitute misconduct, provocation or harassment.
-
-No journalist or station may be selectively punished, deprioritized, denied Verified status or otherwise retaliated against solely for lawful criticism of staff, News Managers, Admins, Admin Assistants, clans or community leadership.
-
-Journalistic Immunity does not protect conduct that violates Territorial.io Terms, the General Server Rules or this Constitution.
+Protect lawful criticism, negative coverage and good-faith disagreement, including reporting that embarrasses staff. Apply the same written rules to comparable cases. Retaliation and selective enforcement are prohibited, including in publishing access, Verified status and queue decisions. Legitimate reporting remains subject to applicable rules.
 
 ## ⛔ II. CODE OF CONDUCT & CORE STANDARDS
 
-### 1. Defamation & Editorial Transparency
+### 1. Accuracy and Editorial Transparency
 
-No News Station or author shall publish a materially false factual assertion while knowing it is false or acting with reckless disregard for its accuracy.
+Knowingly or recklessly publishing a materially false factual claim is prohibited. Good-faith errors, reasonable interpretations and clearly identified opinions alone do not establish fabrication. Correct factual errors under Section I.5.
 
-Good-faith factual errors, reasonable interpretations of available evidence and clearly identified opinions are not deliberate fabrication. They remain subject to the correction requirements in Section I.
+### 2. Debate and Harassment
 
-Analysis and Editorial content must not present opinion or speculation as an established fact.
+Harassment, slurs, targeted threats, bad-faith slander, deliberate fabrication and provocation chiefly intended to generate personal conflict are prohibited. Assess the conduct in context and protect criticism under Section I.6.
 
-### 2. Constructive Debate vs. Malicious “Beefing”
+### 3. Promotions and Links
 
-**Prohibited:**
+Advertising, recruiting and promotional giveaways are prohibited, including disguised pitches. Assess the main purpose, framing, calls to action and destinations together. Allow neutral event coverage and otherwise permitted source links. Disclose material ties, including ownership, development, sponsorship and campaign roles. A tie alone does not establish promotion.
 
-- Bad-faith slander.
-- Personal harassment.
-- Slurs.
-- Targeted threats.
-- Deliberate fabrication.
-- Provocation primarily intended to generate personal conflict rather than report or discuss a legitimate issue.
+Independent stations may include one small masked footer link to their own publication archive or Discord server. The link must serve publication access. Clan-affiliated stations may not include archive, publication-server or Discord invite links, including through intermediary pages, screenshots or codes.
 
-**Allowed and encouraged:**
+### 4. Relevance
 
-- Respectful, evidence-based criticism.
-- Factual debunks.
-- Analytical rebuttals.
-- Negative reporting concerning public conduct or clan events.
-- Good-faith disagreement with staff, stations or community leadership.
+Cover Territorial.io, its players, clans, community events, updates or related tools. Small projects can qualify. Explain indirect connections where needed. Incidental comparisons to other games are allowed.
 
-Criticism, disagreement, embarrassment and negative coverage do not by themselves constitute provocation.
+### 5. Community Elections
 
-### 3. Promotions & Allowed Links
+Election reporting, interviews and reasoned endorsements in labeled editorials are allowed. An author may recommend a vote, with material ties disclosed. Apply the same reporting and conduct rules to every candidate. Campaign-controlled placements, coordinated pitches and posts chiefly urging readers to join a campaign are promotion even with a label.
 
-- Direct advertising of external Discord servers, giveaways, recruitment campaigns, bots or products is prohibited.
-- Neutral articles informing the community about community-hosted events are permitted.
-- Safe, open-source community tools and utilities, such as compliant statistics trackers or map tools, may be linked where relevant.
-- Independent, non-clan stations may include one small masked footer link pointing directly to their publication archive or Discord server.
-- Clan-Affiliated Stations may not include archive links, publication-server links or Discord invite links. They may not use an intermediary page to evade this restriction.
+### 6. Community Tools and Automation
 
-### 4. Relevancy
-
-All articles published in Territorial News must be directly relevant to Territorial.io, clan politics, community events, in-game updates or open-source community utilities.
-
-Small references or comparisons to other games are permitted when the main subject remains relevant to Territorial.io.
+Report on relevant tools and risks. Relevant safe, open-source utility links are allowed under Section II.3. Do not distribute or promote a prohibited use or provide links or instructions that materially enable it. For enforcement, identify the rule and what the article enables. Possible misuse alone is insufficient.
 
 ## 💬 III. THREAD & READER ENGAGEMENT RULES
 
-### 1. Strict One-Thread Limit
+### 1. One Thread per Article
 
-Journalists may create no more than one public discussion thread per published article.
+Journalists may create one public discussion thread directly under each article with the same title. Standalone, duplicate and off-topic threads are prohibited.
 
-### 2. Mandatory Article Tie-In
+### 2. Thread Moderation
 
-The thread must be created directly under the relevant article and share its title.
-
-### 3. No Standalone or Spam Threads
-
-Threads without an accompanying article, duplicate threads and off-topic chatter threads are prohibited.
-
-### 4. Objective Moderation Triggers
-
-News Managers or authorized substitutes may lock, archive or remove discussion threads when:
-
-- The thread has received no activity for at least seven consecutive days.
-- Toxicity escalates beyond constructive debate.
-- Spam or bot activity overpowers genuine discussion.
-- The thread becomes predominantly off-topic.
-- Content in the thread violates server rules or this Constitution.
-
-Journalists are not required to answer every reader inquiry. An author’s failure to respond is not, by itself, grounds for enforcement.
-
-Repeated thread spam may result in thread privileges being revoked.
+Eligible staff may lock, archive or remove threads for seven consecutive inactive days, toxicity, spam or bot disruption, predominantly off-topic discussion or rule violations. Journalists need not answer readers. Repeated thread spam can cost thread privileges. Material restrictions are appealable under Section IX.7.
 
 ## ⭐ IV. CLAN AFFILIATION & TRANSPARENCY
 
 ### 1. Mandatory Disclosure
 
-Every Clan-Affiliated Station must include the following disclaimer on every published article:
+Include this disclaimer on every clan-affiliated article and identify each applicable affiliation. A station profile or logo alone is insufficient.
 
 `⚠️ This news station is affiliated with [Clan Name].`
 
-### 2. Balanced Content Rolling Window
+### 2. Rolling Coverage Limit
 
-A Clan-Affiliated Station must not allow coverage of its affiliated clan to dominate its publication output.
+Include the proposed post. Up to **four of the latest ten** qualifying posts may be Clan-Focused. Below ten, use half rounded up, capped at four. Count substantive news and satire in original order, using each article's subject and affiliation at publication. Correct classifications for proven concealment or evasion.
 
-- Once a station has published at least ten articles, no more than **four of its ten most recently published articles** may be Clan-Focused Articles.
-- Before a station reaches ten articles, no more than half of its published articles, rounded up and subject to a maximum of four, may be Clan-Focused.
-- Managers shall evaluate the substance of an article rather than its title or selected category.
-- Artificially divided articles, token filler articles or substantially duplicate reports published to manipulate the rolling window may be disregarded or counted together.
+Disregard token filler and count duplicates or split coverage once, in the earliest position. Withdrawal, deletion, correction and restorative reposting keep the entry in place. Check a material subject edit to the same story in its original position if still in the window. A new story counts when published, even in an old message. Keep enough safe evidence for a disputed count.
 
-The calculation includes the article being assessed. It does not reset at the start of a new week or month.
-
-This rule establishes a rolling limit rather than requiring a fixed number of unrelated articles before every Clan-Focused report. Stations must not publish filler merely to satisfy the calculation.
-
-Recruitment and advertising remain prohibited regardless of the rolling-window calculation.
-
-### 3. Equal Expectations
-
-Clan-Affiliated Stations are subject to the same factual, structural and conduct standards as independent stations.
+A station can return to balance by publishing qualifying non-clan articles. The cap provides no promotion exemption. Section X.4 preserves station history through changes.
 
 ## 🎨 V. QUALITY, STRUCTURAL STANDARDS & STYLING GUIDE
 
-### 1. Styling Guide Compliance
+### 1. Styling Guide
 
-Articles must comply with the official News Styling Guide, including reasonable paragraph spacing, clear headers, sound English grammar and context links or screenshots supporting Major Factual Claims.
+Follow the Styling Guide for readable spacing, useful headings, clear English and evidence appropriate to the format. It cannot create substantive offenses or override rights. Section VI controls satire presentation.
 
-The Styling Guide may clarify presentation requirements but may not create substantive offenses or override rights established by this Constitution.
+### 2. Removal on Structural Grounds
 
-### 2. Dual Review for Structural Removal
-
-An article may be removed solely for failing structural or Styling Guide standards only when two News Managers agree.
-
-When News Managers are unavailable, unable to act or disqualified, Admin Assistants may fill the unavailable positions. The two-person approval requirement remains in effect and may be satisfied by:
-
-- Two News Managers.
-- One News Manager and one Admin Assistant.
-- Two Admin Assistants when News Managers cannot act.
-
-This safeguard does not prevent immediate protective action against Severe content where delay would create a moderation or safety risk. Such action must receive subsequent review as soon as reasonably possible.
-
-### 3. Interaction with the Fix-It Window
-
-For Minor or Major violations based solely on structural or Styling Guide standards, the article must normally remain published during the applicable Fix-It Window in Section IX so the journalist has a reasonable opportunity to correct it.
-
-Immediate temporary removal before the Fix-It Window expires is permitted only when continued publication creates a reasonable moderation, safety, privacy or substantial misinformation risk. Any such removal must be documented with the reason for bypassing the normal correction period.
-
-If the structural issue is fully corrected within the applicable Fix-It Window, the article shall not be removed for that corrected issue and no formal strike shall be issued for it. If the article was temporarily removed, it must be restored once corrected unless another independent rule still requires its removal.
-
-Severe content remains subject to immediate removal and enforcement.
-
-### 4. Feedback and Logging
-
-The responsible moderators must:
-
-- Log the action in the appropriate internal log.
-- Forward the enforcement record to the designated public enforcement channel where required.
-- Provide written, constructive reasons to both the journalist and their Station Owner.
+Removal based solely on structure or styling requires two eligible decision-makers under Section XI.1. Give constructive written feedback and the applicable Fix-It Window under Section IX.1. Leave the article up during that window unless a separate risk justifies proportionate protective action. If the structural defect is fixed in time, keep the cleared article or republish it under Section IX.9.
 
 ## 🎭 VI. SATIRE NEWS POLICY
 
-### 1. Dedicated Channel
+### 1. Channel and Minimum Content
 
-Satire and humor articles are permitted exclusively in Satire News.
+Put satire and humor in Satire News. Give it a recognizable community-related parody with enough original writing, editing or framing to convey the premise. Images, comics and videos can qualify without prose. Filler, raw links and contextless screenshots do not qualify. Assess the premise and presentation regardless of the reviewer's taste. Use Minor Fix-It for correctable presentation defects and Section V.2 for structural removal.
 
-### 2. Minimum Article Structure
+### 2. Language and Conduct
 
-Satire posts must include a clear headline and a structured body containing at least two distinct sentences.
-
-Single-line shitposts, raw link drops and unformatted screenshots without a parodic narrative are prohibited as low-effort spam.
-
-### 3. Language & Conduct
-
-Satire must be written in English or include an English translation.
-
-Profanity in another language, toxic insults, slurs, targeted harassment or other rule violations do not become permissible merely because content is labeled as satire.
-
-All satire remains subject to Territorial.io Terms and the General Server Rules.
+Use English or translate material text and speech. Wordless satire needs no added prose. Parody provides no exemption from the conduct rules, Territorial.io Terms or applicable General Server Rules.
 
 ## 🤖 VII. AI-GENERATED CONTENT & LLM RULES
 
-AI use is not itself an offense. Enforcement must be based on the quality, honesty, verification and presentation of the published content.
+### 1. Assistance and Responsibility
 
-### 1. Allowed Assistance
+AI assistance is allowed. Routine grammar, spelling, translation and formatting help need no label. Authors remain responsible for facts, quotes, media and sources. Raw, substantially unedited AI drafts are prohibited. Apply the ordinary standards to errors, fabricated quotes, misleading media and other defects.
 
-Grammar correction, spellchecking, translation, formatting assistance and similar tools do not require disclosure.
+### 2. Evidence and Disclosure
 
-### 2. Prohibited Raw or Deceptive Content
-
-Publishing raw, substantially unedited AI-generated drafts as low-effort content is prohibited.
-
-Deceptive AI use, fabricated quotations, fake evidence presented as real and materially false claims resulting from inadequate verification may be enforced according to their actual severity.
-
-Properly disclosed Unverified Reports remain subject to Section I; AI assistance does not remove their verification and transparency obligations.
-
-### 3. Verification and Responsibility
-
-Authors remain fully responsible for every factual claim, quotation, image and source included in their articles, regardless of whether AI assisted with research or drafting.
-
-Materially false claims caused by negligent or reckless verification, including AI hallucinations, are assessed under the same standards as other factual errors or misinformation.
-
-Blaming an AI system does not excuse a violation.
-
-### 4. Evidence of AI Use
-
-An AI-detection tool or score, by itself, is not sufficient evidence that an article violates this section.
-
-News Managers must consider the content, editing quality, verification failures, deceptive presentation and other reasonably available evidence.
-
-### 5. AI Satire and Media Disclosure
-
-Articles using AI-generated satire text, synthetic media or fake AI screenshots must include:
+An AI-specific finding needs reliable evidence of AI use, such as a credible admission or verifiable provenance. Detectors, style and suspicion cannot establish it, even together. Label materially AI-generated satire text or synthetic media, including fake AI screenshots, visibly alongside the content using the following label.
 
 `🤖 AI-generated content/satire`
 
+The label does not permit presenting fake evidence as real.
+
 ## 🛡️ VIII. VERIFIED STATION STATUS
 
-### 1. Territorial Journalist
+### 1. Eligibility
 
-Territorial Journalist is the standard Discord role granted to approved Station Owners and Journalists.
+Territorial Journalist is the standard role for approved owners and journalists. Verified Station recognizes consistent presentation and effort, good-faith response to documented feedback and no active Major or Severe station finding. Disagreement and appeals do not count against responsiveness.
 
-### 2. Verified Station Criteria
+### 2. Decisions and Review
 
-Verified Station is an earned recognition status for stations that demonstrate:
+Two eligible decision-makers must agree to grant or revoke Verified status. Give reasons and appeal notice for denial or revocation. A station may ask for reconsideration after a finding expires. Restore status if the sole basis for revocation is overturned. If reassessment is needed, assign two eligible decision-makers promptly. Correct queue priority if the station qualified earlier.
 
-- Consistent layout formatting and structural effort.
-- Good-faith responsiveness to documented News Manager feedback.
-- No Major+ policy strikes on record, excluding overturned strikes.
+### 3. Returning Stations
 
-Lawful disagreement with feedback or the exercise of appeal rights does not count as non-responsiveness.
-
-### 3. Granting Verified Status
-
-Verified status requires agreement from at least two eligible News Managers where available.
-
-If News Managers are unavailable, unable to act or disqualified, Admin Assistants may substitute while preserving a total of two qualified decision-makers.
-
-### 4. Revocation
-
-Verified status may be revoked when a station no longer satisfies the Verified criteria or following sufficiently serious enforcement.
-
-Revocation requires:
-
-- Agreement from two qualified decision-makers under the same substitution rules used for granting status.
-- Written reasons provided to the Station Owner.
-- Notice of the right to appeal directly to the DoJ Tribunal within seven days.
-
-A revocation remains active while an appeal is pending unless reversed or modified by the Tribunal.
-
-Verified status may not be denied or revoked in retaliation for lawful criticism.
-
-### 5. Priority Queueing
-
-When a station slot becomes available:
-
-1. Verified applicants are considered first, ordered first-come-first-served among themselves.
-2. If no Verified applicant is waiting, standard applicants are considered first-come-first-served among themselves.
-
-The relevant timestamp is the time at which a complete application entered the waiting list.
+An eligible Verified station retains status on legitimate reapplication or after wrongful displacement if it is the same station and still meets the criteria. Loss of a slot alone does not revoke it. A decision to withhold status follows Section VIII.2. Verified applicants get the waiting-list priority in Section X.2.
 
 ## 🛃 IX. EARLY WARNINGS, STRIKES & APPEALS
 
-News Managers operate an Early Warning “Fix It” Window to promote correction and improvement before formal punishment.
+### 1. Fix-It Windows
 
-### 1. Early Warning Grace Periods
+**Minor issues get 24 hours. Major issues get one hour. Severe risks allow immediate protection without a correction window.** Use a Fix-It Window for a correctable Minor or Major defect. Explain why a defect is Major when applying the shorter window.
 
-- 🟠 **Minor Issues:** Eight hours to edit and resolve the issue after receiving manager feedback.
-- 🔴 **Major Issues:** One hour to edit and resolve the issue after receiving manager feedback.
-- ⚫ **Severe Issues:** No grace period; immediate enforcement is permitted.
+Keep a working private station contact authorized to act on notices. Privately notify the journalist and owner where practicable. Start the station clock on valid delivery to its designated contact or verified owner, with a working way to submit a fix or withdrawal. An individual's clock starts on valid individual notice with a usable submission route. Individual penalties require fair notice and a chance to answer. Notice states the content, rule, proposed severity, fix and deadline. A working private route the recipient can access is sufficient for direct delivery without a read receipt. If delivery or submission fails, give the full window once both work. No deadline-based strike may follow an invalid window. Independently justified protection or proven completed misconduct can still be addressed under the applicable rules.
 
-For remediable Minor or Major compliance issues, correction within the applicable grace period prevents a formal strike for the corrected defect.
+Allow reasonable extensions for genuine obstacles where the risk can be managed. Leave the post up unless a specific safety, privacy, substantial misinformation or comparable risk requires protection under Section IX.3. Use the least restrictive effective measure. Before deleting, preserve a minimum safe copy where reasonably possible and permitted. Keep a private way to submit fixes.
 
-The Fix-It Window does not automatically erase responsibility for completed Major misconduct, including reckless misinformation, deliberate fabrication, deliberate concealment of clan affiliation or recruitment/advertising violations. Prompt correction or removal may be considered a mitigating factor when determining enforcement.
+Timely correction or withdrawal prevents a strike for a correctable defect. Accept a full late fix before final action if the delay caused no material harm and there is no documented abuse. A fix can mitigate proven completed misconduct, including recruitment, fabrication or deliberate concealment. Repeated timely fixes alone do not establish evasion. Apply Section IX.8 when staff skip a required window.
 
-Severe offenses are subject to immediate enforcement.
+### 2. Severity and Evidence
 
-### 2. Factual-Error Classification
+- A harmless typo normally needs only correction. A good-faith factual error can be Minor depending on its importance and the response.
+- Reckless misinformation and deliberate fabrication are Major. Fabrication can be Severe where it forms part of targeted harassment, creates a serious safety risk or causes comparably serious harm.
+- Severe offenses include Malicious Leaks, serious threats, slurs and targeted harassment. Section I.3 protects responsible public-interest reporting.
+- An accidentally missing disclosure is Minor. Deliberate concealment is Major and needs evidence beyond a missing tag. Grade other violations by what the rule prohibits, the evidence of intent or recklessness where relevant, and the harm or risk.
 
-- A harmless typographical mistake is normally corrected without a strike.
-- A good-faith factual error is normally handled through correction and may be treated as Minor depending on its materiality and the journalist’s response.
-- Reckless misinformation, meaning publication of a material claim without reasonable regard for whether it is true, is a Major offense.
-- Deliberate fabrication is a Major offense and may be treated as Severe where it forms part of targeted harassment, creates a serious safety risk or causes comparably serious harm.
-- Malicious Leaks are Severe offenses.
-- Legitimate public-interest reporting based on responsibly handled leaked or confidential material is not a Malicious Leak.
+Use reliable evidence and the written rule. Consider available context that could change the result. Share the substance of decisive adverse evidence, safely redacted, and allow a meaningful response. Sustain a finding only on evidence the affected party can fairly answer. Protect confidential sources.
 
-### 3. Classification and Review
+### 3. Decisions and Protective Action
 
-A News Manager may independently classify and enforce a clear violation.
+Give the affected party a meaningful chance to answer a proposed Major finding before finalizing it. A second eligible decision-maker must independently agree when the evidence, classification or severity is reasonably disputed, including a dispute apparent on the record. Severe strikes and permanent revocation always need two approvals. If approval is unavailable, use only a supported measure within one person's authority.
 
-Where the facts, applicable rule or severity are reasonably disputed, a second eligible News Manager must review a proposed Major or Severe strike before it is finalized.
+One eligible moderator can take urgent protective action for a documented risk. Record its grounds, scope and timing. Seek second review immediately for a provisional Severe publishing restriction and end that restriction 24 hours after it starts if two-person approval has not been obtained. Do not restart the clock for the same incident. Credit provisional time served for the same conduct.
 
-One News Manager may take immediate protective action in a Severe case. The classification must then receive a second review as soon as reasonably possible.
+Review article-specific holds within 24 hours of imposition or renewal. If missed, the designated AA or eligible backup must decide within the next 24 hours. An unsupported hold ends, including at the second deadline if no eligible reviewer records a current justification. Notify the affected party and promptly clear and return content under Section IX.9 once it can safely return. Any continuing withholding requires a specific applicable rule.
 
-Admin Assistants may perform these functions when News Managers are unavailable, unable to act or disqualified.
+Each restriction must have its own grounds, affected privileges and duration. When one ends, is overturned or is stayed, the responsible staff member restores the affected privileges promptly, leaving separately valid measures in force. For a deadline-based stay or expiration, the change is due at the deadline and the designated backup acts if the responsible staff member cannot.
 
 ### 4. Conflict of Interest and Recusal
 
-A News Manager or substituting Admin Assistant must not decide or review a case where they:
+Recuse for personal involvement, being the subject of the article, material involvement with an affected station, belonging to an affected clan or any other substantial conflict. Appeal reviewers must also have had no role in the original decision or approval.
 
-- Are personally involved in the underlying dispute.
-- Are the subject of the article.
-- Own, work for or materially participate in an affected News Station.
-- Belong to or lead an affected clan.
-- Have another substantial personal conflict that could reasonably call their impartiality into question.
-
-The case must be reassigned to an eligible News Manager or, when necessary, an Admin Assistant.
+Record recusals and reassign through an eligible person. Involved officials can supply evidence or forward submissions. They cannot choose or direct reviewers, decide the case or relief, or exercise discretion over remedies.
 
 ### 5. Progressive Strike System
 
-**🟠 Minor Offenses — If Unfixed**
+| Severity | Penalty |
+| --- | --- |
+| **Minor, if unfixed** | First, a logged warning with constructive feedback. Second, a three-day posting cooldown. Third and subsequent, seven days of probation with closer review and ordinary publishing rights. |
+| **Major** | First, a seven-day restriction. Second, a fourteen-day restriction and content review before return. Third, permanent publishing revocation subject to Sections IX.3 and IX.7. |
+| **Severe** | Immediate protection where needed. A confirmed finding brings a thirty-day publishing revocation for the responsible party and AA review under applicable server rules. |
 
-Examples include accidentally missing tags, broken formatting, thread spam and minor factual errors that remain uncorrected.
+Record proven violations. Apply at most one strike and one tier per responsible party per incident, at the highest severity warranting a strike. Give reasons for treating acts as distinct. Time-limited penalties run concurrently unless specific reasons for distinct acts justify consecutive terms. Do not stack overlapping conduct or restart an ended term for the same finding.
 
-- **First offense:** Logged warning with constructive feedback.
-- **Second offense:** Three-day posting cooldown.
-- **Third offense:** Seven-day probation.
+For progression, count only sustained, unexpired findings of the same severity. Minor strikes expire after 90 days and Major or Severe strikes after 180 days, from written final enforcement notice or the end of the resulting time-limited sanction, whichever is later. Expired and overturned findings do not count against a journalist or station in progression, Verified status or queue decisions. Expiry alone does not end permanent revocation. Retaining a restricted audit record does not keep a finding active.
 
-**🔴 Major Offenses**
+Address individual misconduct to the journalist. Station-wide penalties require separate proof that station leadership participated, authorized or knowingly allowed it, or failed to fulfill an identified station duty after valid notice and a reasonable opportunity to act. Give reasons for each responsible party and limit the measure to the relevant person, article or station privileges.
 
-Examples include deliberately concealing clan affiliation, reckless misinformation, deliberate fabrication, recruitment spam and materially false AI-generated claims caused by reckless verification.
+### 6. Notice and Accountability
 
-An accidentally missing clan disclosure is Minor. Deliberate concealment is Major and must be supported by evidence beyond the missing tag alone.
+Privately notify each affected journalist, owner or applicant of material decisions in writing. Give the action, rule, reasons, relevant severity, duration or fix, and the appeal route and deadline. Follow Section IX.2 when sharing evidence.
 
-Remediable Major compliance failures may avoid a strike when fully corrected within the applicable Fix-It Window. Completed Major misconduct may still receive a strike after correction; prompt correction may mitigate the enforcement imposed.
+Keep one restricted case record for evidence, decisions, responsible staff, approvals, notices, deadlines and outcomes. A notice and short record suffice for routine correction. Publish proportionate summaries of final removals and formal sanctions. Withhold details or the summary if needed to protect someone or avoid amplifying harm, and record why. Correct an earlier public summary in the same location. Keep routine notices and sensitive evidence private.
 
-- **First offense:** Seven-day restriction.
-- **Second offense:** Fourteen-day restriction and content review before returning.
-- **Third offense:** Permanent revocation of news-publishing privileges.
+### 7. Private Appeals and Deadlines
 
-**⚫ Severe Offenses — Immediate Enforcement**
+An affected journalist, station or applicant may appeal formal warnings, strikes, article removals, material publishing or thread restrictions, Verified denial or revocation, and admissions, queue or slot decisions. File through the AAs' single private intake within **seven days of valid written notice giving a usable route**. Preserve receipt dates through reassignment and combine duplicate filings. No separate server appeal is required.
 
-Examples include slurs, targeted harassment, Malicious Leaks, serious threats and deliberate toxicity creating substantial harm.
+At receipt, the intake contact or backup records and acknowledges the appeal and refers it to an uninvolved AA. An independently eligible News Manager may review only as an AA-authorized backup. An assigned reviewer or separately authorized independent official may decide interim relief. Decide within **14 days of receipt**, with one reasoned extension of up to **seven more days** communicated before day 14. Fresh review keeps the original clock. Review continues after a sanction expires.
 
-- **Immediate action:** Thirty-day revocation of station privileges and escalation to the Admin Assistants for full server review.
+Loss of review capacity starts when the intake learns that the assigned reviewer cannot act or no eligible reviewer is available, when no eligible reviewer accepts within **48 hours of referral**, or when the assigned reviewer misses a decision deadline or fails to answer an availability check within **48 hours**. For a permanent revocation, the intake checks availability on a timely appeal or a reported gap, even if a reviewer previously accepted. The intake or backup records the earliest applicable trigger, seeks reassignment within **48 hours of loss** and tells the appellant of delays. A replacement must accept and be able to meet the existing deadlines.
 
-### 6. Enforcement Records and Notice
+Before permanent revocation, confirm a usable intake, independent coverage for review and relief, and primary and backup staff able to restore access on time. Without coverage use only an otherwise authorized time-limited measure. If capacity is lost while revocation is appealable or under timely appeal, seek expedited independent relief when reassignment cannot finish in time. At **72 hours from loss**, staff must implement an automatic stay unless an independent merits ruling is in effect. A narrower restriction authorized independently in writing by hour 72 requires a documented necessity and ends within **seven more days** unless superseded by an independent merits ruling. Reassignment, fresh review or later expiry of the filing period cannot reset or lift these safeguards. If the stay precedes an appeal, open independent review at once, invite a response and start the ordinary decision clock. Join a later timely appeal to that case without resetting the clock or changing its actual filing date.
 
-Formal enforcement actions must be documented in the appropriate internal logs. Public enforcement records shall be forwarded to the designated public channel where required.
+At the final deadline without an independent merits ruling, the staff member or backup ends the contested news restriction and stops using the unresolved finding for progression, Verified or queue decisions. Keep the appeal open. Reimposition requires an independent merits ruling. A case returned for fresh review still needs an independent final merits decision. Stays and default relief leave separately justified article holds and higher-level enforcement under their own rules.
 
-Records must identify:
+### 8. Appeal Decisions and Remedies
 
-- **Date/Time**
-- **Manager**
-- **Target Outlet/User**
-- **Action Taken**
-- **Reason/Context**
+An appeal alone does not pause a measure. An independent official authorized under Section IX.7 may grant relief based on apparent error, urgency, proportionality and risk. Prioritize cases where delay could defeat relief, including contested vacant slots. Apply Section IX.2 and give written reasons for relief and for upholding, narrowing, overturning or directing fresh review. An appeal cannot increase the penalty.
 
-The affected journalist and Station Owner must receive written notice identifying:
+Undo or narrow unsupported actions, including for an incorrect rule or severity, missed notice or approval, or a conflicted moderator. If staff skipped a required Fix-It Window and a correctable defect remains, a different eligible moderator gives the full window and private fix route. Credit time served. Mark overturned findings in the audit record and remove them from active use. Restore access and correct applicable notices, status, queue and slots, even after expiry or when no repost is possible.
 
-- The content or conduct at issue and the applicable rule.
-- The reasons for the decision and its severity classification.
-- The enforcement action and its duration, where applicable.
-- The required correction and deadline, where applicable.
-- The right to appeal directly to the DoJ Tribunal within seven days of notice.
+The written ruling assigns remedies to an eligible News Manager or authorized AA substitute, with the needed permissions or help from the permissions holder. Notify the affected party of completion or delay and record outstanding remedies until completed. The designated backup acts when the responsible staff member cannot.
 
-### 7. Direct DoJ Appeals
+### 9. Restorative Republication
 
-A station or affected journalist receiving a strike, article removal, Verified-status revocation or publishing restriction has seven days from notice to file an appeal directly with the Department of Justice Tribunal.
+When deletion is overturned, or an article removed for protection or without a required Fix-It Window is corrected and cleared, an eligible News Manager republishes it safely as a new message on behalf of the original station. Discord cannot restore the deleted message in place. A specifically authorized and eligible AA may substitute if no News Manager can act.
 
-No separate general server appeal is required before filing with the DoJ.
+Use a faithful safe copy or approved correction. Seek an author- or station-approved reconstruction if needed. Credit the original station and author, and show the original date, where safe. Keep the accurate date and new link in the restricted record. Give the owner a reasonable, stated time to decline the repost privately, with author consultation where practicable. Proceed after that time unless the owner declines. If no safe, authorized copy or safe attribution is possible, explain why privately and complete all other remedies.
 
-Cases contesting news-enforcement decisions are decided independently by a DoJ Judge. News Managers and Admin Assistants involved in the original decision may provide evidence but may not judge the appeal.
-
-Proceedings follow the official DoJ Tribunal Phase Guidelines. Final judicial verdicts and signed Phase Agreements are binding on the station and news administration.
-
-### 8. Effect of an Appeal
-
-Filing an appeal does not suspend the original enforcement action. The action remains active unless and until the DoJ Tribunal reverses or modifies it.
-
-If an action is overturned:
-
-- The corresponding strike, restriction and adverse finding must be removed from the station’s disciplinary record.
-- The overturned action may not negatively affect future enforcement, waiting-list treatment or Verified eligibility.
-- Verified status must be restored if it was revoked solely because of the overturned action.
+Keep one qualifying entry in its original position and on its original date for the clan window and inactivity. A restorative repost adds no count entry or penalty. The original date still counts for inactivity if a ruling establishes that the publication qualified and the article cannot return.
 
 ## 📦 X. SLOT LIMITS, WAITING LIST & INACTIVITY
 
-### 1. 15-Station Cap
+### 1. Station Cap
 
-The limit of fifteen News Station slots remains in place to respect Discord channel limits.
+There are fifteen News Station slots.
 
-### 2. First-Come-First-Served Waiting List
+### 2. Admissions and Waiting List
 
-The waiting list operates on a first-come-first-served basis, subject only to the Verified priority defined in Section VIII:
+Publish one application route and common requirements, including owner contact, affiliation and a sample. Confirm entry or name what is missing. Verified applicants go first. Within either tier use complete receipt time, then submission order if known. Give reasons and appeal notice for rejection or disputed placement.
 
-- **Tier 1:** Verified applicants, ordered by their complete application time.
-- **Tier 2:** Standard applicants, ordered by their complete application time.
-
-News Managers may verify eligibility and completeness but may not reorder applicants through personal discretion.
+Correct the original timestamp and tier where a ruling finds an error. Restore a wrongly displaced eligible station promptly if its slot is vacant. Preserve an innocent station's legitimately allotted slot. If the original slot was legitimately allotted, give the wrongly displaced station priority over both ordinary tiers at the next vacancy for which it is eligible. Order multiple eligible displaced stations by their original entitlement. Notify affected stations privately.
 
 ### 3. Inactivity
 
-A station that publishes no relevant news for fourteen consecutive days may have its slot reassigned to the next eligible applicant.
+A station that publishes no substantive relevant news for **14 consecutive days** may lose its slot. Count from its last qualifying publication, or activation if it has never published. Exclude documented periods when a platform or channel problem, temporary station sanction or overturned decision actually prevented publication.
 
-A station removed solely for inactivity may reapply immediately when it wishes to return. It enters the waiting list under the ordinary priority and first-come-first-served rules.
+Before reassigning the slot, give the owner valid private notice of the dates at issue and at least **48 hours from delivery** to correct the count or resume substantive publishing. Without valid notice and a full opportunity to respond, defer reassignment. Staff must give written reasons and the appeal route if they reassign. Inactivity alone is not a strike. Stations removed solely for inactivity may reapply immediately under the ordinary queue.
+
+If an appeal changes which publication qualifies or supplies excluded time, recalculate using the original dates. Withdraw an unsupported inactivity decision and apply Section X.2 if the slot has been allotted. Give a fresh full notice if the corrected count still supports reassignment.
+
+### 4. Ownership and Rebranding
+
+Report a material ownership or affiliation change. Recheck eligibility and disclosures. The same station keeps its slot, history and station findings through a legitimate change, subject to ordinary eligibility, inactivity and enforcement rules. Personal findings stay with the person. Where a transfer or rebrand appears to be evasion, decide continuity from evidence of editorial control and use of publishing privileges. Give reasons and an appeal route if access changes.
 
 ## 🏛️ XI. NEWS ADMINISTRATION & AMENDMENTS
 
-### 1. Appointment and Substitution
+### 1. Appointment, Substitution and Oversight
 
-News Managers are appointed through the server’s Admin structure.
+The server Admin structure appoints News Managers. Eligible AAs substitute when managers are unavailable, unable to act or disqualified. For two approvals, two eligible staff review independently, using AAs only for unavailable News Manager positions. If a pair cannot act, explain the delay and defer, subject to Section IX.3.
 
-When News Managers are unavailable, unable to moderate or disqualified by a conflict of interest, Admin Assistants may perform news-moderation and enforcement duties in their place.
+Report alleged conflicts, retaliation, selective enforcement or repeated procedural breaches privately to an uninvolved AA. The AA arranges reassignment and checks affected cases where a recurring breach could have changed outcomes. Decisions are challenged through Section IX.7. Staff conduct goes through existing staff accountability procedures. Raising a concern is protected against retaliation. A shared press room may be used for updates and general questions. Keep individual cases private.
 
-Substitution does not remove any two-person approval or independent-review safeguard established by this Constitution.
+### 2. Amendments and Adoption
 
-### 2. Amendments
+The AA team must formally approve amendments to the Constitution or Guidelines. Publish changes and the effective date with reasonable notice. Update the authoritative Discord text and Guidelines by that date, and other guidance promptly.
 
-Changes to this Constitution or the abbreviated News Guidelines require approval through the Admin Assistant team’s established approval process before taking effect.
+Before adoption, designate intake and backup, independent review and relief authority, permission coverage and evidence access and retention. Test the live rules, private routes, public record, permission changes and safe reposting. Defer the effective date without working intake, independent review or deadline coverage.
 
-Every approved amendment must:
+### 3. Non-Retroactivity and Transition
 
-- Be publicly documented.
-- Identify its effective date.
-- Be incorporated into the authoritative Discord version.
-- Be reflected in secondary guidelines within a reasonable period.
+New or materially stricter rules apply only to conduct on or after their effective date. An unchanged old article cannot trigger a new penalty. Use current rules for materially new content and ordinary republication. A restorative repost keeps the original substantive news standard, subject to applicable current higher-level requirements. Earlier qualifying articles may supply rolling-window history for new decisions.
 
-### 3. No Retroactive Enforcement
+Apply the rules in force at the time of the conduct to pending findings, using a later standard where it is more favorable on the issue. Use the new notice and appeal protections from the effective date. Recalculate expiry from the original final notice or sanction end. Rerouting, reconsideration and remedies do not restart expiry. Keep unsubstantiated, expired or overturned findings out of progression, Verified and queue decisions.
 
-A new or materially stricter rule may not be enforced against conduct that occurred before the rule’s effective date.
-
-Later amendments may clarify future interpretation but may not be used to manufacture a past violation.
+Transfer unresolved appeals from the former process privately, with their original filing dates. Accept reasonable proof of timely filing when a transfer record is missing. Give fresh notice and the full seven days if the old route was unusable or ceased operating before the filing period ended and no final appeal decision exists. Apply the new 14-day decision period from the effective date to transferred cases already received, without changing filing dates. For a permanent revocation still appealable or under timely appeal, count a known gap in review capacity from the effective date. Finally decided cases are not reopened by adoption. Any interim routing before adoption needs separate AA authorization under existing rules.
 
 ### 4. Policy Hierarchy
 
-For news administration, the order of authority is:
-
-1. Territorial.io Terms and applicable General Server Rules.
+1. Applicable Discord Terms, Territorial.io Terms and General Server Rules.
 2. This Constitution.
 3. The abbreviated News Guidelines.
 4. The News Styling Guide and other secondary instructions.
 
-A lower-level policy must be interpreted consistently with every higher-level authority.
+Apply the specific higher-level rule when it governs. A news appeal changes only news measures within the reviewer's authority. A separate server-wide sanction follows its governing process.
 
 ## CORE GUIDING PRINCIPLE
 
-> **We do not judge News Stations based on who runs them; we judge them strictly by what they produce and how they act.**
-
-> **The same principle applies to enforcement: decisions must be based on written rules, evidence and consistent procedure; not identity, affiliation, personal disagreement or embarrassment caused by lawful reporting.**
+> Judge stations by what they publish and how they act. Judge enforcement by the written rules, reliable evidence and consistent procedure.

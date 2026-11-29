@@ -1,109 +1,60 @@
 # 📰 TERRITORIAL.IO NEWS GUIDELINES
 
-## 1. FACTS, OPINION & REQUIRED LABELS
+**Draft companion to v2.0.** The current [Discord Constitution](https://discord.com/channels/991752805213802516/1559235456112140290) remains authoritative.
 
-- Verify facts before publishing and support major factual claims with context links or screenshots. Keep coverage relevant to Territorial.io, clan politics, community events, updates or community tools.
-- **NEWS:** Factual reporting. 
-- **ANALYSIS:** Clearly identified interpretation grounded in facts or evidence.
-- **EDITORIAL:** Opinion pieces must include:
+## 1. Report and correct
+
+- Cover Territorial.io, its community, events, updates or tools. Source major claims. Give the measure, source and period for statistics. Preserve meaning in headlines, quotes and screenshots.
+- Use **News** for facts, identify **Analysis**, and use this label for opinion pieces.
 
 `EDITORIAL — This article contains the opinion of its author or news station.`
 
-**UNVERIFIED REPORT:** Rumors or materially unverified allegations must carry this disclaimer directly below the title:
+- For materially unverified reports, place the following label below the title.
 
 `⚠️ UNVERIFIED REPORT: This article covers community rumors/speculation. No official evidence has been verified.`
 
-Labels do not excuse fabricated claims, harassment or reckless disregard for accuracy.
-
-Confidential sources and responsible public-interest leaks are allowed. Assess sources and corroborate material claims. Doxxing, passwords, intimate material and leaks enabling harassment or unauthorized access are prohibited.
-
-Material does not become a Malicious Leak merely because it originated from a private, staff-only or archived channel. Applicable Server Rules concerning privacy or confidentiality still apply, and enforcement relying on such a rule must identify the specific rule.
-
-## 2. RIGHT OF RESPONSE & CORRECTIONS
-
-- For serious allegations, controversial disputes or major clan developments, offer affected parties a reasonable opportunity to comment where circumstances permit. You do not need their approval to publish.
-- If contacted parties decline or do not respond, state:
+- For serious allegations, disputes or major clan developments, seek comment where practicable. If they decline or haven’t replied before publication, include this note.
 
 `Reached out to [Party] for comment; no response was provided prior to publication.`
 
-- Breaking news may proceed before a response arrives. Add, fairly summarize or acknowledge substantive later responses when reasonably practicable.
-- Fix material factual errors promptly with a visible correction note. Retract reports whose central claim is fundamentally false or unsupported. Minor typos may be silently fixed.
-- Good-faith errors are not automatically misinformation. Reckless misinformation and deliberate fabrication are Major offenses; fabrication causing serious harassment or safety risks may be Severe.
-- Corrections may mitigate enforcement but do not automatically excuse reckless or deliberate misconduct.
+- Publish time-sensitive news and acknowledge later substantive replies where practicable. Correct material errors visibly. Retract or replace a report whose central claim fails.
+- Protect confidential sources. Use only private material needed in the public interest, keep its context and redact sensitive details. Follow server privacy rules. Doxxing, intimate material and other Malicious Leaks are prohibited.
 
-## 3. CONDUCT, LINKS & PRESENTATION
+---
 
-- Lawful criticism, negative coverage and disagreement are protected. Retaliation, including selective enforcement or queue/Verified discrimination, is prohibited.
-- No slurs, threats, harassment, bad-faith slander or provocation primarily intended to create personal conflict.
-- Malicious Leaks are Severe offenses and receive immediate enforcement.
-- No direct ads, recruitment campaigns or giveaway spam. Neutral community-event reporting and relevant links to safe, open-source community tools are allowed.
-- **Independent stations:** One small masked footer link to their archive or Discord server.
-- **Clan-affiliated stations:** No archive, publication-server or invite links, including indirect workarounds.
-- Follow the Styling Guide: clear headers, readable spacing, sound English grammar and evidence for major claims.
-- Removal solely for structural faults requires two News Managers. AAs may fill unavailable positions; two-person approval remains required.
-- For Minor or Major structural faults, the article normally remains published during the applicable Fix-It Window so the journalist can correct it. Immediate temporary removal is allowed where continued publication creates a reasonable moderation, safety, privacy or substantial misinformation risk.
-- If the structural issue is corrected within the deadline, the article must remain or be restored and no strike is issued for that corrected structural issue.
+## 2. Conduct, links and clan coverage
 
-## 4. CLAN AFFILIATION & COVERAGE
-
-Every article from a clan-affiliated station must include:
+- Criticism and good-faith disagreement are protected. Harassment, slurs, targeted threats and fabrication are prohibited. You can report on elections and recommend a vote in a reasoned, labeled editorial. Campaign placements and recruitment belong outside news.
+- Keep ads and disguised pitches out. Disclose material ties such as ownership, sponsorship or a campaign role. You may report on tools and link to relevant safe, open-source utilities. Do not promote or materially enable prohibited uses.
+- Independent stations may add one small masked footer link to their archive or Discord server. Clan-affiliated stations cannot link to archives, publication servers or Discord invites, even indirectly.
+- Use this disclosure in every clan-affiliated article.
 
 `⚠️ This news station is affiliated with [Clan Name].`
 
-- No more than **4 of the latest 10 articles** may primarily concern the station's affiliated clan. Below 10 articles: no more than half, rounded up, capped at 4.
-- Include the current article in the count. Incidental clan mentions do not count. Substance matters more than an article's title or label.
-- Filler, artificial splitting and duplicate reports cannot be used to manipulate the count. Recruitment remains prohibited.
-- Accidentally missing a tag is Minor; deliberately concealing affiliation is Major.
+- Include the proposed post. At most **4 of the latest 10** qualifying posts may focus on your affiliated clan. Below 10, use half rounded up, capped at 4. Count substantive satire and news in original order. Deletion or restorative republication keeps one entry. Filler, duplicates and split coverage do not pad the count. Check main-subject edits against the cap.
 
-## 5. AI & SATIRE
+---
 
-- AI assistance is allowed. Raw, substantially unedited AI drafts are prohibited as low-effort content. Authors remain responsible for facts, quotes, sources and media.
-- AI detectors alone are insufficient evidence of a violation. Grammar, translation and formatting tools need no disclosure.
-- AI-generated satire text, synthetic media or fake AI screenshots require:
+## 3. Format, satire and AI
+
+- Follow the Styling Guide. Use at most one discussion thread, tied to the article with the same title. Replies are optional.
+- Use **Satire News**. Give your parody a clear community premise in writing, a caption, a comic, an image or video. Translate material text and speech where needed. Skip filler, raw links and contextless screenshots.
+- AI help is allowed. Check facts, quotes, sources and media. No raw AI drafts. Detection scores and style are insufficient evidence. Routine grammar, translation and formatting help needs no label. Label materially AI-generated satire text or synthetic media.
 
 `🤖 AI-generated content/satire`
 
-Satire belongs exclusively in **Satire News**. Include a headline, at least two body sentences, and English text or an English translation.
+## 4. Slots and Verified status
 
-No single-line shitposts, raw link drops or screenshots without a parodic narrative. Slurs, harassment and foreign profanity do not become acceptable as satire.
+- There are **15 slots**. After **14 days** without qualifying news, staff must give at least **48 hours** to respond or publish before reassigning a slot. You can reapply immediately after removal for inactivity.
+- Verified applicants go first in the ordinary queue. Within each tier, the first complete application goes first. Verified stations show consistent quality, respond in good faith and have no active Major or Severe station finding.
+- A wrongly displaced eligible station gets its slot back if vacant or priority for the next eligible vacancy.
 
-Server Rules and Territorial.io Terms still apply.
+---
 
-## 6. DISCUSSION THREADS
+## 5. Fix-It, penalties and appeals
 
-One thread per article, directly beneath it, with the same title. No standalone, duplicate or off-topic threads.
-
-Threads may be moderated for seven consecutive days without activity, toxicity, spam, bots or rule violations. Authors need not answer every reader; silence alone is not misconduct. Repeated thread spam may cost thread privileges.
-
-## 7. WARNINGS, PENALTIES & APPEALS
-
-**Fix-It windows after feedback:** Minor 8 hours; Major 1 hour; Severe immediate.
-
-Remediable Minor or Major compliance issues corrected within the applicable Fix-It Window normally receive no strike for the corrected defect.
-
-The Fix-It Window does not automatically erase responsibility for completed Major misconduct such as reckless misinformation, deliberate fabrication, deliberate concealment of affiliation or recruitment/advertising violations. Prompt correction may mitigate enforcement.
-
-- **Minor, if unfixed:** Logged warning → 3-day posting cooldown → 7-day probation.
-- **Major:** 7-day restriction → 14-day restriction + content review → permanent publishing revocation.
-- **Severe:** Immediate 30-day station-privilege revocation + AA server review.
-
-Conflicted managers must recuse. Disputed Major/Severe classifications require second review; immediate protection is allowed in Severe cases. AAs act when News Managers cannot.
-
-Enforcement notice must identify the rule, reason, action, applicable correction deadline and appeal deadline.
-
-Appeal directly to the **DoJ Tribunal within 7 days of notice**, including for article removal or Verified revocation. Enforcement remains active during appeal. Overturned actions must be cleared from disciplinary records and cannot harm future enforcement, queue treatment or Verified status.
-
-## 8. STATION SLOTS & VERIFIED STATUS
-
-- **15 slots:** A slot may be reassigned after 14 consecutive days without relevant news. Stations removed only for inactivity may reapply immediately through the normal queue.
-- **Waiting list:** Verified applicants first, then standard applicants; first-come-first-served within each tier, using complete application time.
-- **Verified:** Consistent quality, good-faith responsiveness to feedback and no Major strikes on record, excluding overturned strikes. Disagreement or appeals are not non-responsiveness.
-- Grant/revocation requires two News Managers; AAs may substitute. Revocation needs written reasons and allows DoJ appeal.
-
-Amendments require AA approval, public documentation and an effective date. New or stricter rules cannot be applied retroactively.
-
-> We judge stations by what they produce and how they act, not who runs them.
-
-> The same principle applies to enforcement: decisions must be based on written rules, evidence and consistent procedure; not identity, affiliation, personal disagreement or embarrassment caused by lawful reporting.
-
-> Read the [Full Constitution](https://discord.com/channels/991752805213802516/1559235456112140290) for definitions, enforcement procedures and appeals. It prevails over these Guidelines and the Styling Guide.
+- Keep a working private station contact. Valid notice and a usable way to submit a fix start the clock. **Minor issues get 24 hours. Major issues get one hour.** Correct or withdraw on time to avoid a strike for a correctable defect. Proven completed misconduct can still be sanctioned. Severe risks can require immediate action. A provisional Severe publishing restriction ends after 24 hours without two approvals. Structural removal needs two eligible reviewers.
+- **Minor, if unfixed** · warning → 3-day cooldown → 7-day probation. **Major** · 7 days → 14 days with review → permanent revocation. **Severe** · 30 days after confirmation, plus AA server review. Minor strikes expire after 90 days and Major or Severe strikes after 180, measured as set out in the Constitution.
+- Appeal formal warnings, strikes, removals, publishing or thread restrictions and Verified, admissions, queue or slot decisions through the private route in your notice within **seven days**. Independent review is due **14 days from receipt**, with one reasoned extension of up to seven days. At the final deadline, unresolved news restrictions end and the finding cannot be used for progression, Verified status or queue decisions while review continues. Loss of review capacity can pause a permanent ban sooner.
+- If staff skipped a window you were owed and a defect remains, you get the full window. An eligible News Manager reposts a safe, cleared copy after overturned deletion or successful correction following protective deletion or a missed Fix-It Window. The new message keeps original credit and date where safe and adds no count or penalty. Other remedies still apply if it cannot return.
+- New or stricter rules apply only from their effective date.
