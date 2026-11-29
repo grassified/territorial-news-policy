@@ -31,8 +31,10 @@ For the purposes of this Constitution:
 - **Unverified Report:** Reporting based materially on rumors, speculation or allegations that have not been sufficiently verified.
 - **Satire:** Clearly separated fictional, parodic or humorous content not presented as factual reporting.
 - **Major Factual Claim:** A factual assertion important to the article’s main conclusion, allegations or public impact.
-- **Strike:** A formally logged disciplinary finding under the progressive enforcement system.
-- **Restriction:** A temporary or permanent limitation on publishing privileges.
+- **Strike:** A formally logged disciplinary finding under the progressive enforcement system. The first Minor logged warning counts as a Minor finding. A correction notice is separate from a disciplinary finding.
+- **Posting cooldown:** A three-day pause of the affected party’s news-publishing privileges.
+- **Probation:** A seven-day period in which the affected party may publish subject to closer review under the ordinary rules and safeguards.
+- **Restriction:** A temporary limit on the affected party’s news-publishing privileges. **Revocation** removes those privileges for the period stated in the decision or permanently, as provided in Section IX. Verified status revocation is a separate decision under Section VIII.
 - **Malicious Leak:** The publication of private personal information, credentials, intimate material or other sensitive information primarily intended or reasonably likely to facilitate harassment, doxxing, unauthorized access or serious personal harm.
 - **Recruitment or Advertising:** Content whose primary purpose is to attract members, participants, customers or traffic to a clan, server, product, giveaway, bot or service.
 
@@ -228,21 +230,11 @@ This safeguard does not prevent immediate protective action against Severe conte
 
 ### 3. Interaction with the Fix-It Window
 
-For Minor or Major violations based solely on structural or Styling Guide standards, the article must normally remain published during the applicable Fix-It Window in Section IX so the journalist has a reasonable opportunity to correct it.
-
-Immediate temporary removal before the Fix-It Window expires is permitted only when continued publication creates a reasonable moderation, safety, privacy or substantial misinformation risk. Any such removal must be documented with the reason for bypassing the normal correction period.
-
-If the structural issue is fully corrected within the applicable Fix-It Window, the article shall not be removed for that corrected issue and no formal strike shall be issued for it. If the article was temporarily removed, it must be restored once corrected unless another independent rule still requires its removal.
-
-Severe content remains subject to immediate removal and enforcement.
+Minor and Major structural defects follow the Fix-It procedure in Section IX. The article normally stays up during the window. The two-person rule in Section V.2 applies to removal based solely on structure. Where immediate protective action is independently justified under Section IX, document the risk and obtain any required review before finalizing removal.
 
 ### 4. Feedback and Logging
 
-The responsible moderators must:
-
-- Log the action in the appropriate internal log.
-- Forward the enforcement record to the designated public enforcement channel where required.
-- Provide written, constructive reasons to both the journalist and their Station Owner.
+Follow the private notice, logging and public-record requirements in Section IX. Send constructive reasons to both the journalist and the Station Owner.
 
 ## 🎭 VI. SATIRE NEWS POLICY
 
@@ -330,9 +322,9 @@ Revocation requires:
 
 - Agreement from two qualified decision-makers under the same substitution rules used for granting status.
 - Written reasons provided to the Station Owner.
-- Notice of the right to appeal directly to the DoJ Tribunal within seven days.
+- Notice of the seven-day appeal deadline and the independent review route in Section IX.
 
-A revocation remains active while an appeal is pending unless reversed or modified by the Tribunal.
+Section IX governs temporary relief and restoration.
 
 Verified status may not be denied or revoked in retaliation for lawful criticism.
 
@@ -351,15 +343,19 @@ News Managers operate an Early Warning “Fix It” Window to promote correction
 
 ### 1. Early Warning Grace Periods
 
-- 🟠 **Minor Issues:** Eight hours to edit and resolve the issue after receiving manager feedback.
-- 🔴 **Major Issues:** One hour to edit and resolve the issue after receiving manager feedback.
-- ⚫ **Severe Issues:** No grace period; immediate enforcement is permitted.
+- 🟠 **Minor:** 24 hours to correct or withdraw the affected content.
+- 🔴 **Major:** One hour to correct or withdraw the affected content.
+- ⚫ **Severe:** Immediate protective action is permitted. There is no required correction window.
 
-For remediable Minor or Major compliance issues, correction within the applicable grace period prevents a formal strike for the corrected defect.
+**Notice and start.** Send a private written notice to the journalist and Station Owner by DM or an established private station contact channel. Identify the content, applicable rule, proposed severity, required fix or withdrawal, exact deadline and time zone, and how to reply. The window begins when both have been sent a complete notice by a channel they can access. If one cannot be reached, use the station’s designated private contact that can relay the notice to the affected party and log the attempts and the delivery route. If no such delivery is possible, do not impose a deadline-based strike. A read receipt is unnecessary. If delivery takes longer than expected, confirm a deadline that gives the full window from valid delivery. Log the notice and any extension.
 
-The Fix-It Window does not automatically erase responsibility for completed Major misconduct, including reckless misinformation, deliberate fabrication, deliberate concealment of clan affiliation or recruitment/advertising violations. Prompt correction or removal may be considered a mitigating factor when determining enforcement.
+**Extensions and temporary removal.** Use a reasonable extension for a documented obstacle such as a notice sent when the author was asleep, unavailable editing access or a correction that needs more time, where the risk can be managed. Confirm the revised deadline privately. The content normally stays up.
 
-Severe offenses are subject to immediate enforcement.
+An eligible moderator may temporarily hide it when continued publication presents a specific safety, privacy, substantial misinformation or other material moderation risk and a narrower measure would be insufficient. Record and explain the reason, keep the correction opportunity available, and restore compliant content when the risk is resolved. If Discord does not support restoration, allow corrected reposting without a duplicate-post penalty.
+
+**Effect of correction.** Full, timely remediation prevents a strike for that defect. An uncorrected defect after the deadline may result in proportionate removal or enforcement under Sections V and IX. Accept a complete late fix before final action where the delay caused no material harm and there is no documented abuse. Explain any decision to proceed.
+
+If the conduct is already complete and cannot be undone, such as deliberate fabrication, concealment or recruitment spam, it may still warrant a strike. Prompt correction or withdrawal may mitigate the penalty. Repeating corrected defects alone does not create strikes. Documented, deliberate attempts to evade enforcement, including reposting knowingly noncompliant content after correction or using another account or station to bypass a restriction, may be enforced separately under the applicable rule. Prove the evasion before escalating.
 
 ### 2. Factual-Error Classification
 
@@ -372,13 +368,11 @@ Severe offenses are subject to immediate enforcement.
 
 ### 3. Classification and Review
 
-A News Manager may independently classify and enforce a clear violation.
+An eligible News Manager may decide a clear case within the limits of this Constitution. Base a finding on reliable evidence of the conduct and the applicable rule. State the rule, evidence and reason for the severity. A second eligible decision-maker must independently agree before a reasonably disputed Major strike or any Severe strike is finalized. The second reviewer must check the evidence, severity and procedure. If they disagree, use only a supported, less restrictive action within the applicable approval limits while the issue is resolved.
 
-Where the facts, applicable rule or severity are reasonably disputed, a second eligible News Manager must review a proposed Major or Severe strike before it is finalized.
+One eligible News Manager may take immediate protective action in a Severe case. Seek second review immediately. If two-person approval has not been obtained within 24 hours, end any provisional publishing restriction under this Constitution. A specific item may remain hidden only as long as a documented ongoing risk warrants it. An eligible moderator must reassess and log that risk daily until review, restoration or action under an identified higher-level rule. Credit time spent under a provisional restriction toward a final restriction for the same conduct.
 
-One News Manager may take immediate protective action in a Severe case. The classification must then receive a second review as soon as reasonably possible.
-
-Admin Assistants may perform these functions when News Managers are unavailable, unable to act or disqualified.
+When News Managers are unavailable, unable to act or disqualified, eligible AAs can act under Section XI.1.
 
 ### 4. Conflict of Interest and Recusal
 
@@ -390,7 +384,7 @@ A News Manager or substituting Admin Assistant must not decide or review a case 
 - Belong to or lead an affected clan.
 - Have another substantial personal conflict that could reasonably call their impartiality into question.
 
-The case must be reassigned to an eligible News Manager or, when necessary, an Admin Assistant.
+The case must be reassigned to an eligible News Manager or, when necessary, an Admin Assistant. Log the recusal. A conflicted person may provide evidence and answer questions. They must leave deliberation and may not select or direct the reviewer. An appeal reviewer must also have had no role in the original decision or its approval.
 
 ### 5. Progressive Strike System
 
@@ -418,47 +412,37 @@ Remediable Major compliance failures may avoid a strike when fully corrected wit
 
 Examples include slurs, targeted harassment, Malicious Leaks, serious threats and deliberate toxicity creating substantial harm.
 
-- **Immediate action:** Thirty-day revocation of station privileges and escalation to the Admin Assistants for full server review.
+- **Immediate action:** Protect readers and evidence as needed. A confirmed Severe finding carries a thirty-day revocation of the responsible party’s news-publishing privileges and escalation to the Admin Assistants for full server review. Apply station-wide revocation only where the station is responsible under the rule below.
+
+**Counting findings.** Record each proven violation. Apply at most one strike and one progressive penalty tier per responsible party for the same incident, using the highest supported severity. Treat materially distinct conduct separately only when the notice explains the distinct acts. Do not stack consecutive penalties for overlapping conduct or count the same finding twice. Completed acts still count once if the article is withdrawn. Additional active Minor findings stay at the third tier. A new finding at that tier may start a new probation period on its own notice, with overlapping days served concurrently.
+
+**Active record.** Count only sustained, unexpired findings of the same severity for progression. Minor findings expire after 90 days and Major and Severe findings after 180 days, measured from the written final enforcement notice or the end of the resulting time-limited sanction, whichever is later. Preserving an audit entry does not keep a finding active. Expiration does not itself reverse permanent revocation. An overturned finding never counts.
+
+**Who is responsible.** Address individual misconduct to the journalist. Hold a station responsible only on separate evidence that the owner or editorial leadership participated in, authorized or knowingly allowed it, or failed to address a station-level duty after notice and a reasonable chance to act. Explain the basis for each affected party and narrow the measure to the relevant account, article or station privileges.
 
 ### 6. Enforcement Records and Notice
 
-Formal enforcement actions must be documented in the appropriate internal logs. Public enforcement records shall be forwarded to the designated public channel where required.
+Keep internal records of correction notices and material actions, including warnings, removals, restrictions and later changes. Record the date and time, decision-makers, outlet or user, action and duration, rule, relevant evidence and reasons. Include required approvals, notice and deadline, and any review outcome. Limit access to sensitive evidence.
 
-Records must identify:
+Send both the journalist and Station Owner private, professional written notice of a material decision. Include what happened, why, its severity, applicable duration or fix, and where and by when to appeal. Give enough detail to allow a meaningful response and redact sensitive material. Publish a proportionate summary of final article removals and formal sanctions in the designated public enforcement channel. Where even a summary would identify a protected person or amplify harm, leave out identifying details or withhold the summary and record why. State the action and reason without reproducing harmful evidence, private contacts or unnecessary personal details. Routine correction requests stay private.
 
-- **Date/Time**
-- **Manager**
-- **Target Outlet/User**
-- **Action Taken**
-- **Reason/Context**
+### 7. Direct DoJ Appeals and Fallback Review
 
-The affected journalist and Station Owner must receive written notice identifying:
+A station or affected journalist may appeal a warning that counts as a disciplinary finding, strike, article removal, Verified revocation, publishing restriction or contested slot or admissions decision within seven days of valid written notice. File directly with the Department of Justice (DoJ) Tribunal. No general server appeal is required first. A timely submission to either designated route preserves the filing date if rerouted. If both receive the appeal, coordinate one review. The filing period begins only when a complete notice identifies a usable filing route.
 
-- The content or conduct at issue and the applicable rule.
-- The reasons for the decision and its severity classification.
-- The enforcement action and its duration, where applicable.
-- The required correction and deadline, where applicable.
-- The right to appeal directly to the DoJ Tribunal within seven days of notice.
+An independent DoJ Judge decides under the official DoJ Tribunal Phase Guidelines. Final judicial verdicts and signed Phase Agreements are binding on the station and news administration. Original decision-makers may provide evidence only.
 
-### 7. Direct DoJ Appeals
+**Fallback.** If the DoJ has no usable intake, confirms it cannot hear the case, or cannot confirm within 48 hours after filing that an eligible judge can take the case in time for meaningful review, use the AA-designated private appeal contact. An uninvolved, eligible AA reviews the case under Sections IX.4 and IX.8. This fallback requires AA approval and a published intake route before it can be used. If no eligible AA is available, the intake contact records the appeal, preserves the filing date, informs the appellant and routes it when an independent reviewer becomes available. An unavailable or conflicted reviewer cannot uphold a decision by default. Scheduled restrictions still expire on time.
 
-A station or affected journalist receiving a strike, article removal, Verified-status revocation or publishing restriction has seven days from notice to file an appeal directly with the Department of Justice Tribunal.
+### 8. Effect of an Appeal and Remedies
 
-No separate general server appeal is required before filing with the DoJ.
+An appeal leaves enforcement in place unless an independent reviewer grants temporary relief or changes the decision. Prioritize cases where the action will expire before review or a delay would make relief ineffective. Decide any request for temporary relief as soon as practicable. Consider the strength of the apparent error, urgency, proportionality, and risk to the community. Keep necessary Severe safety measures in place while the documented risk persists. Give private reasons for any decision on relief.
 
-Cases contesting news-enforcement decisions are decided independently by a DoJ Judge. News Managers and Admin Assistants involved in the original decision may provide evidence but may not judge the appeal.
+Review timely appeals even after the action ends. Give the affected party an opportunity to respond to material evidence with necessary redactions. Give written reasons for upholding, narrowing, overturning or sending a decision back for a fresh review. An appeal does not increase the penalty.
 
-Proceedings follow the official DoJ Tribunal Phase Guidelines. Final judicial verdicts and signed Phase Agreements are binding on the station and news administration.
+If the wrong rule or severity was used, required notice or approval was missing, or a conflicted moderator acted, undo or narrow the unsupported action. Restore the article or allow corrected reposting if safe, correct the notice and restart the full Fix-It Window where owed. A different eligible moderator may address a supported underlying violation through the correct procedure. Preserve narrowly necessary protective measures under Section IX.3 and credit any time already served for the same conduct.
 
-### 8. Effect of an Appeal
-
-Filing an appeal does not suspend the original enforcement action. The action remains active unless and until the DoJ Tribunal reverses or modifies it.
-
-If an action is overturned:
-
-- The corresponding strike, restriction and adverse finding must be removed from the station’s disciplinary record.
-- The overturned action may not negatively affect future enforcement, waiting-list treatment or Verified eligibility.
-- Verified status must be restored if it was revoked solely because of the overturned action.
+If an action is overturned, remove the corresponding finding and penalty from the active disciplinary record and mark the audit entry overturned. End the restriction, restore affected privileges and Verified status where eligible, and repair any affected queue position. Correct any public enforcement record where it was originally published. Apply those record and public corrections even if the restriction was fully served. An overturned action may not harm future enforcement, queue treatment or Verified eligibility.
 
 ## 📦 X. SLOT LIMITS, WAITING LIST & INACTIVITY
 
