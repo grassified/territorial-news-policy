@@ -1,5 +1,7 @@
 # TERRITORIAL.IO NEWS STATION CONSTITUTION 📰
 
+> **v2.0 proposal.** The version in the designated Discord policy location remains in effect pending approval and the announced effective date.
+
 > *Open. Transparent. Fair.*
 
 > **A framework built for creators: protecting journalistic freedom, eliminating staff bias and building a transparent news ecosystem.**
@@ -316,15 +318,13 @@ Verified Station is an earned recognition status for stations that demonstrate:
 
 - Consistent layout formatting and structural effort.
 - Good-faith responsiveness to documented News Manager feedback.
-- No Major+ policy strikes on record, excluding overturned strikes.
+- No active Major or Severe findings against the station under Section IX. An overturned or expired finding does not disqualify a station.
 
 Lawful disagreement with feedback or the exercise of appeal rights does not count as non-responsiveness.
 
 ### 3. Granting Verified Status
 
-Verified status requires agreement from at least two eligible News Managers where available.
-
-If News Managers are unavailable, unable to act or disqualified, Admin Assistants may substitute while preserving a total of two qualified decision-makers.
+Granting Verified status requires two eligible decision-makers under Section XI.1. Give the Station Owner written reasons for a denial and the private appeal route and seven-day deadline under Section IX.7.
 
 ### 4. Revocation
 
@@ -338,7 +338,9 @@ Revocation requires:
 
 Section IX governs temporary relief and restoration.
 
-Verified status may not be denied or revoked in retaliation for lawful criticism.
+Verified status may not be denied or revoked in retaliation for lawful criticism. After a finding expires, the station may request a fresh decision based on the current criteria.
+
+The implementation lead under Section XI.1 restores Verified status if an appeal overturns the sole basis for taking it away and corrects any affected queue priority under Section X.2. For overturned denials that need a fresh decision, assign two eligible decision-makers to reassess the application promptly, using the reviewer’s ruling. Give written reasons after reassessment. If a station is found entitled to earlier Verified priority, repair its original queue position. A separate current basis for withholding status needs its own written, appealable decision.
 
 ### 5. Priority Queueing
 
@@ -487,13 +489,21 @@ The waiting list operates on a first-come-first-served basis, subject only to th
 - **Tier 1:** Verified applicants, ordered by their complete application time.
 - **Tier 2:** Standard applicants, ordered by their complete application time.
 
-News Managers may verify eligibility and completeness but may not reorder applicants through personal discretion.
+News Managers or authorized substitutes may verify eligibility and completeness. Apply the same published requirements to every applicant. Publish the application route and what is needed for a complete application, including an owner contact, station affiliation and a representative submission. Acknowledge receipt privately, explain any missing information and confirm queue entry when complete. Use the time the complete application was received, even if staff acknowledge it later. Use submission order to break a timestamp tie where available. Explain any rejection or disputed placement in writing. An applicant or station may appeal a contested slot or admissions decision under Section IX.7.
+
+When a decision is overturned, the implementation lead directs the eligible queue or slot administrator to repair the application time and tier and record the correction. Restore the slot if it is still vacant and the party is eligible. If it has already been allotted, preserve the approved occupant’s slot and give the wrongly displaced party the next slot it would have qualified for under Section VIII.5, using the corrected queue position. Apply the same repair when a Verified decision affected the tier. Notify the affected party privately.
 
 ### 3. Inactivity
 
-A station that publishes no relevant news for fourteen consecutive days may have its slot reassigned to the next eligible applicant.
+A station that publishes no relevant news for fourteen consecutive days may have its slot reassigned to the next eligible applicant. Count from the latest qualifying publication or, if the station has never published, from slot activation. Exclude only documented periods when a platform or channel access problem, a temporary station-wide sanction or the overturned decision actually prevented the station from publishing.
 
-A station removed solely for inactivity may reapply immediately when it wishes to return. It enters the waiting list under the ordinary priority and first-come-first-served rules.
+Before reassignment, privately tell the owner the dates relied on and allow at least 48 hours to identify a counting error or resume substantive publishing. If inactivity is confirmed and continues, issue written reasons and the Section IX.7 appeal route. Inactivity by itself is not a strike. A station removed solely for inactivity may reapply immediately through the ordinary waiting list.
+
+If a ruling clears a wrongly removed qualifying publication, the implementation lead has the eligible records administrator use its original publication date in the inactivity calculation, including when it was the latest post and no safe repost is possible. Recalculate with any documented excluded time and correct the internal record. Withdraw unsupported notices or reassignments and apply Section X.2 if the slot was allotted. If the recalculation still supports inactivity, send a fresh notice with the full 48-hour opportunity before reassignment.
+
+### 4. Ownership and Rebranding
+
+Notify News Managers of a material ownership or affiliation change. Recheck eligibility, disclosures and any pending Verified decision using the ordinary rules. A genuine change of name or ownership does not reset the same station’s slot, publication history or station findings. An individual finding stays with the individual. When a purported transfer or rebrand appears to evade a restriction, establish continuity from evidence such as who retains editorial control or who is using the publishing privileges. Provide reasons and an appeal route for any decision that changes the station’s access.
 
 ## 🏛️ XI. NEWS ADMINISTRATION & AMENDMENTS
 
@@ -503,7 +513,15 @@ News Managers are appointed through the server’s Admin structure.
 
 When News Managers are unavailable, unable to moderate or disqualified by a conflict of interest, Admin Assistants may perform news-moderation and enforcement duties in their place.
 
-Substitution does not remove any two-person approval or independent-review safeguard established by this Constitution.
+Substitution does not remove any two-person approval or independent-review safeguard established by this Constitution. Any required pair may consist of two eligible News Managers, a News Manager and an eligible AA where substitution is needed, or two eligible AAs where no eligible News Managers can act. Each person makes their own review. If no eligible pair is available, defer the decision, explain the delay to those affected and apply only measures authorized for one person, subject to Section IX.3.
+
+Give complaints about selective enforcement, retaliation, conflicts or failure to follow procedure to an eligible News Manager or AA who was not involved. They must route challenges to an enforcement decision through Section IX and correct clear notice or record errors within their authority. An unresolved staff conduct issue goes through existing server staff procedures. Raising a concern or filing an appeal does not justify adverse treatment.
+
+Use the News Press Room, where available, for general guidance, policy updates and shared questions. Keep correction notices, case evidence and appeals in private contacts accessible to those handling or affected by the case. Preserve original internal action records and link subsequent corrections to the record.
+
+**Implementing a ruling.** The reviewer names an eligible News Manager as implementation lead. If none can act, refer it through the designated AA coordinator for an eligible, authorized substitute with the needed permissions. The lead ends or reverses affected news publishing restrictions, updates Verified status or arranges any fresh decision under Section VIII.4, and directs the eligible queue or records administrator to correct waiting-list, inactivity, and disciplinary records. The lead assigns any republication under Section IX.9 and ensures any applicable public enforcement correction is made. If a step requires a different role or a permission the lead lacks, the lead refers that step to an eligible authorized person and tracks it. If nobody can act, the intake coordinator records the outstanding steps, informs the affected parties privately and pursues reassignment. The conclusion and completed corrections are recorded.
+
+Before permanent publishing revocation, confirm a usable private intake and an authorized independent reviewer available to take a timely appeal and requests for relief. Record the staff member and backup with permission to implement any automatic stay under Section IX.7 and how they will track the deadline and restore access without a discretionary decision. Keep the two-person decision requirement in Section IX.3. If independent review cannot be staffed, use only an otherwise justified time-limited measure under the applicable approvals. Do not extend or restart it for the same conduct merely because staffing is unresolved.
 
 ### 2. Amendments
 
@@ -511,27 +529,31 @@ Changes to this Constitution or the abbreviated News Guidelines require approval
 
 Every approved amendment must:
 
-- Be publicly documented.
-- Identify its effective date.
+- Be publicly documented with a clear summary.
+- Identify its effective date and provide reasonable notice of material changes.
 - Be incorporated into the authoritative Discord version.
-- Be reflected in secondary guidelines within a reasonable period.
+- Be reflected in the abbreviated Guidelines by the effective date and in other affected guidance within a reasonable period.
+
+**Before adoption.** The AAs must approve appeal, assignment and relief authority, any posting backup and the station’s option to decline republication. Publish how to reach the single private intake, the private station contact method and the public enforcement-record location. Verify intake access, an available authorized reviewer, backup coordination and recusal coverage, and the permissions to implement role changes, republication and public corrections. Designate permissions coverage for automatic stays and verify it can restore access when due, including if no independent decision-maker can act. Confirm access to current applicable higher-level rules. If no usable intake or independent reviewer capacity is available, defer adoption.
 
 ### 3. No Retroactive Enforcement
 
-A new or materially stricter rule may not be enforced against conduct that occurred before the rule’s effective date.
+A new or materially stricter rule applies only to conduct on or after its effective date. An unchanged older article does not trigger a v2.0 penalty. Apply current rules to independently republished content and material new additions. An authorized remedial repost under Section IX.9 keeps the original publication date and applicable substantive news standard, subject to current higher-level requirements for safe publication. Use the new rolling-window method only for publications and subject changes assessed from the effective date onward. Earlier qualifying articles may supply the history.
 
-Later amendments may clarify future interpretation but may not be used to manufacture a past violation.
+Pending cases use the substantive rules in force at the time of the conduct and any later standard more favorable to the affected party. Apply current notice and review protections when the amendments take effect. Recalculate expiry for prior active findings under Section IX.5 using the original dates. A later notice, rerouting or remedy does not restart the clock. Exclude overturned, expired or unsubstantiated findings from escalation and Verified eligibility. Expiry alone does not reverse permanent revocation.
+
+Unresolved appeals filed through the former process transfer privately to the designated intake. Keep the original filing date and accept evidence of timely filing from the appellant if a transfer record is missing. Give a fresh valid notice and the full seven days if the previously specified route was unusable or ceased operating before the filing deadline and no final appeal decision exists. Decide timely pending cases even if the sanction has ended. For a pending or still appealable permanent publishing revocation that lacks independent review capacity at adoption, apply Section IX.7 and count discovery from the effective date if staff already know of the gap. Adoption does not reopen a finally decided case. Before this amendment takes effect, any interim routing or decision authority requires separate AA authorization under existing rules.
 
 ### 4. Policy Hierarchy
 
 For news administration, the order of authority is:
 
-1. Territorial.io Terms and applicable General Server Rules.
+1. Applicable Discord Terms, Territorial.io Terms and General Server Rules.
 2. This Constitution.
 3. The abbreviated News Guidelines.
 4. The News Styling Guide and other secondary instructions.
 
-A lower-level policy must be interpreted consistently with every higher-level authority.
+Apply higher-level rules when they govern the conduct. The General Server Rules address matters such as conduct, advertising, evasion, misinformation and cheating tools. Document the specific applicable rule when relying on it. A news decision or appeal under this Constitution changes only news-system measures within the reviewer’s authority. Any separate server-wide sanction or review follows its governing process.
 
 ## CORE GUIDING PRINCIPLE
 
