@@ -4,8 +4,8 @@
 
 ## 1. Report and correct
 
-- Cover Territorial.io, its players, clans, events, updates or tools. Small topics and brief references to other games are fine when the main story is relevant.
-- Verify important claims and show the evidence. For statistics, say what you measured, where the numbers came from and over what period. Keep headlines, quotes and screenshots fair to the evidence.
+- Cover Territorial.io, its players, clans, events, updates or tools. Small stories and relevant comparisons are welcome.
+- Verify important claims and show the evidence. For statistics, give the measure, source and period. Keep headlines, quotes and screenshots fair.
 - Use **News** for facts and identify **Analysis** grounded in evidence. Label opinions with:
 
 `EDITORIAL — This article contains the opinion of its author or news station.`
@@ -32,30 +32,34 @@
 
 `⚠️ This news station is affiliated with [Clan Name].`
 
-- Count the current post. At most **4 of the latest 10** may focus on your affiliated clan. Below 10, use half, rounded up, capped at 4. Count genuine publications across both news channels, in original order. Filler, splitting, duplicates and reposts cannot reset or pad the count.
+- Count the current post. At most **4 of the latest 10** may focus on your affiliated clan. Below 10, use half, rounded up, capped at 4. Count genuine publications across both news channels, in original order. Substantive satire counts. Deletion or an authorized repost keeps one entry at its original date. Check a change of main subject against the cap before posting it. Filler, duplicates and split coverage do not pad the count.
 
 ---
 
 ## 3. Format, satire and AI
 
-- Follow the Styling Guide. Use clear headers and readable spacing. Create at most one discussion thread, directly under the article with the same title. No duplicate or off-topic threads. A thread can be closed after seven inactive days. You do not have to answer every reader.
+- Follow the Styling Guide. Use clear headers and readable spacing. Create at most one discussion thread, directly under the article with the same title. No duplicate or off-topic threads. Threads can close after seven inactive days. Replies are optional.
 - Use **Satire News** for satire. Give the post a clear community-related premise and develop it through writing, a caption, a comic, an edited image or a video. Use English or translate material text and speech. Filler, raw links and contextless screenshots do not qualify. Server Rules and Territorial.io Terms apply.
 - AI assistance is allowed. Check your facts, quotes, sources and media. Raw, substantially unedited AI drafts are prohibited. Style, detector scores and suspicion without reliable evidence cannot justify punishment. Grammar, translation and formatting help need no label. Label materially AI-generated satire text or synthetic media, including fake AI screenshots:
 
 `🤖 AI-generated content/satire`
 
+## 4. Slots and Verified status
+
+- There are **15 slots**. After **14 days** without relevant news, staff must give at least **48 hours** to respond or publish before reassigning the slot. You can reapply immediately if removed solely for inactivity.
+- Verified applicants get priority. Within each tier, the first complete application goes first. Verified stations show consistent quality, respond to feedback in good faith and have no active Major or Severe findings against the station.
+- Minor strikes expire after 90 days and Major/Severe strikes after 180 days, from final notice or the end of a time-limited penalty, whichever is later. Expiry alone does not lift a permanent publishing ban.
+
 ---
 
-## 4. Fix-It Windows, penalties and appeals
+## 5. Fix-It, penalties and appeals
 
-- To fix a remediable defect, you get **24 hours for Minor** or **1 hour for Major** from valid private notice to the journalist and Station Owner. Correct or withdraw it on time to avoid a strike for the defect. Ask for more time if needed. Posts usually stay up during the window. Staff can temporarily remove a post to address a documented risk. A removal for structure alone requires two eligible reviewers.
-- Severe cases may need immediate action. Fixing a post can reduce the consequences of completed misconduct, such as deliberate fabrication or recruitment spam.
-- **Minor, if unfixed:** logged warning → 3-day posting cooldown → 7-day probation.
-- **Major:** 7-day restriction → 14-day restriction and content review → permanent publishing revocation.
-- **Severe:** 30-day loss of publishing privileges after confirmation, plus Admin Assistant server review.
-- **Appeal within 7 days of valid notice** to the DoJ Tribunal. Use the published Admin Assistant fallback if the DoJ is unavailable. An independent reviewer can grant temporary relief and review an expired penalty. If the required Fix-It Window was skipped, reviewers can order restoration or a fresh window. Overturned decisions must be corrected, including their effects on privileges, Verified status, records and the waiting list.
-
-## 5. Slots and Verified status
-
-- There are **15 slots**. After **14 days** without relevant news, a slot can be reassigned following notice. You can reapply immediately if removed solely for inactivity.
-- Verified applicants get priority. Within each tier, the complete application that arrived first goes first. Verified stations show consistent quality, respond to feedback in good faith and have no active Major or Severe findings against the station.
+- **Minor: 24 hours. Major: 1 hour.** The clock starts after valid private notice to the journalist and Station Owner with a way to submit a fix. Correct or withdraw on time to avoid a strike for the defect. Ask for more time if needed.
+- Posts usually stay up. An urgent risk may require immediate protection. Removal solely for structure needs two eligible reviewers. Fixing a post may reduce penalties for completed misconduct.
+- **Minor, if unfixed:** logged warning → 3-day cooldown → 7-day probation.
+- **Major:** 7-day restriction → 14-day restriction with review → permanent publishing revocation.
+- **Severe:** 30-day loss of publishing privileges after confirmation, plus AA server review. An emergency publishing restriction ends after 24 hours without two-person approval.
+- **Appeal within 7 days of valid notice** through the private intake designated by the Admin Assistants (AAs) in your notice. An authorized independent decision-maker can grant temporary relief. An independent reviewer decides timely appeals even after a penalty ends. This route needs AA approval before use.
+- If review capacity is lost while a permanent publishing ban can still be appealed or is under appeal, staff have 48 hours from discovery to seek reassignment. At hour 72 the ban pauses unless an independent final decision is in effect. Any independently authorized interim limit ends within seven more days. Review continues. Separate safety holds and server rules still apply.
+- If staff skipped a Fix-It Window you were owed, you get the full window and a private way to send a corrected copy.
+- Whenever a deletion is overturned, an eligible News Manager reposts a cleared, safe copy as a new message, with the original station, author and date where safe. The station may decline. The repost adds no count entry or penalty. Staff still correct applicable notices, records, Verified status and queue position.
